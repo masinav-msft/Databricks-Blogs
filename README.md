@@ -246,13 +246,15 @@ ORDER BY AvgOrderValue DESC;
 
 ---
 
-### Act 2 — INTELLIGENCE: Turning Trusted Data into Business Context & AI
+### Act 2 — INTELLIGENCE: Turning Trusted Data into Business Context & AI with Fabric IQ
 
 Showing that Fabric can see a Databricks table is only Act 1. **Act 2** answers the question: *How do we transform trusted enterprise data into business context and an intelligent reasoning layer?*
 
-#### Step 1: Build a Direct Lake Semantic Model & Power BI Experience (Analytics Persona)
+#### Step 1: Build the Fabric IQ Semantic Layer (Ontology, Direct Lake & Power BI)
 
-Directly from our Fabric Lakehouse (or directly from the Mirrored Azure Databricks catalog item), our business analyst clicks **New semantic model** in the ribbon:
+With **Fabric IQ**, raw Lakehouse and mirrored Unity Catalog tables are elevated into a governed semantic and ontology layer—unifying business entities, relationships, and DAX metrics so both BI analysts and AI agents speak the exact same business language.
+
+Directly from our Fabric Lakehouse (or directly from the Mirrored Azure Databricks catalog item), our business analyst clicks **New semantic model** in the ribbon (and can pair it with a **Fabric IQ Ontology** item to model domain entities and graph relationships):
 
 ![Creating a New Semantic Model from the Lakehouse in Microsoft Fabric](./images/new-semantic-model.png)
 
@@ -326,7 +328,7 @@ One of the 5 core requirements of our architecture is **preserving governance bo
 | **Azure Databricks Unity Catalog** | Primary table definitions, DLT/Lakeflow lineage, ETL jobs, ML models | **Service Principal** or **Organizational Account (OAuth)** configured in the Fabric connection | Requires `USE CATALOG`, `EXTERNAL USE SCHEMA`, and `SELECT`. Controls which schemas/tables can be discovered and mirrored. |
 | **Microsoft Fabric (Mirrored UC & OneLake)** | Zero-copy catalog metadata, OneLake shortcuts, SQL Analytics Endpoint | **Microsoft Entra ID** (single identity plane across Azure & Fabric) | **Important:** Unity Catalog RLS/CLM policies do *not* automatically carry over into Fabric. Access in Fabric is governed by **Fabric Workspace Roles**, **Item Permissions**, and **OneLake Security (Data Access Roles)** synced via Entra ID groups. |
 | **OneLake Catalog Federation (Fabric → Databricks)** | Foreign Catalog pointers in Unity Catalog reading Fabric Lakehouse/Warehouse | **Azure Databricks Access Connector (Managed Identity)** or **Service Principal** + OneLake short-lived user-delegated SAS tokens | Governed in Databricks via `USE CATALOG`, `USE SCHEMA`, and `SELECT` on the Foreign Catalog; backed by Fabric `Read all OneLake data` permissions. |
-| **Fabric Data Agent & Microsoft Foundry** | Semantic instructions, NL2SQL generation, agent orchestration | **On-Behalf-Of (OBO) User Identity Pass-Through** | Queries executed by the Fabric Data Agent inside Microsoft Foundry run under the **calling user's Entra ID identity**, ensuring users only see data they are authorized to read in Fabric. |
+| **Fabric IQ, Data Agent & Microsoft Foundry** | Ontology, semantic instructions, NL2SQL/DAX generation, agent orchestration | **On-Behalf-Of (OBO) User Identity Pass-Through** | Queries executed by the Fabric Data Agent inside Microsoft Foundry run under the **calling user's Entra ID identity**, ensuring users only see data they are authorized to read in Fabric. |
 
 ### Key Limitations & Best Practices to Keep in Mind (As of November 2026)
 
@@ -342,4 +344,4 @@ When advising enterprise customers who have invested heavily in Azure Databricks
 
 - **Don't disrupt what works:** Keep your battle-tested Spark engineering, Lakeflow/DLT pipelines, and Unity Catalog governance in Azure Databricks.
 - **Connect without copying:** Use **Mirrored Azure Databricks Unity Catalog** and **OneLake Catalog Federation** to create a bidirectional, zero-copy bridge between Azure Databricks and Microsoft Fabric.
-- **Complete the Data → Intelligence → Experience journey:** Use Microsoft Fabric to turn raw tables into business-ready semantic context (Direct Lake & Fabric Data Agents), **Microsoft Foundry** to build multi-tool reasoning agents, and **Copilot / Teams / Apps** to put intelligence directly in the flow of work.
+- **Complete the Data → Intelligence → Experience blueprint:** Use **Fabric IQ** (Ontology & Direct Lake Semantic Models) and **Fabric Data Agents** to turn raw tables into governed business context, **Microsoft Foundry** to build multi-tool reasoning agents, and **Copilot / Teams / Apps** to put intelligence directly in the flow of work.
