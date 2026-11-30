@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 980" width="1280" height="980" role="img" aria-label="Microsoft Azure Reference Architecture: 3-Act Data to Intelligence to Experience">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 980" width="1280" height="980" role="img" aria-label="Unity Catalog Meets OneLake: A Practical Blueprint for Zero-Copy Data, Fabric IQ, and Microsoft Foundry Agents">
   <defs>
     <style>
       .font { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
-      .doc-title { font-size: 21px; font-weight: 600; fill: #1B1A19; }
+      .doc-title { font-size: 19.5px; font-weight: 600; fill: #1B1A19; }
       .doc-sub { font-size: 13px; font-weight: 400; fill: #605E5C; }
       .zone-num { font-size: 11px; font-weight: 700; fill: #FFFFFF; letter-spacing: 0.5px; }
       .zone-title { font-size: 14.5px; font-weight: 600; fill: #201F1E; }
@@ -41,8 +41,8 @@
   <rect x="0" y="0" width="1280" height="6" fill="#0078D4"/>
 
   <!-- Architecture Title Header -->
-  <text x="36" y="40" class="font doc-title">The Modern Azure Journey: Where Data Meets AI (Data &#8594; Intelligence &#8594; Experience)</text>
-  <text x="36" y="61" class="font doc-sub">Reference Architecture: Extending Azure Databricks Unity Catalog Investments with Microsoft Fabric, OneLake, Fabric IQ &amp; Microsoft Foundry</text>
+  <text x="36" y="40" class="font doc-title">Unity Catalog Meets OneLake: A Practical Blueprint for Zero-Copy Data, Fabric IQ, and Microsoft Foundry Agents</text>
+  <text x="36" y="61" class="font doc-sub">3-Act Enterprise Blueprint (Data &#8594; Intelligence &#8594; Experience): Extending Azure Databricks Investments Without Forced Migration</text>
   <line x1="36" y1="74" x2="1244" y2="74" stroke="#EDEBE9" stroke-width="1.5"/>
 
   <!-- ========================================================================= -->

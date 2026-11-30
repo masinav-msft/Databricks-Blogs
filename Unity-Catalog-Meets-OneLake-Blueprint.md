@@ -1,6 +1,6 @@
-# The Modern Azure Journey: Where Data Meets AI — Extending Azure Databricks Investments with Microsoft Fabric Interoperability
+# Unity Catalog Meets OneLake: A Practical Blueprint for Zero-Copy Data, Fabric IQ, and Microsoft Foundry Agents
 
-*Published: November 3, 2026 | Technical Architecture & Interoperability Guide*
+*Published: November 2026 | Technical Architecture & Interoperability Guide*
 
 ---
 
@@ -10,7 +10,7 @@ When organizations discuss enterprise AI, the conversation almost always begins 
 2. **How does business intelligence and context get created from that data?**
 3. **Where will business users ultimately experience and consume that intelligence?**
 
-This is the modern Azure journey: **Data → Intelligence → Experience**.
+This is our three-act enterprise blueprint: **Data → Intelligence → Experience**.
 
 And at the very start of this journey sits a foundational architectural principle that guides everything in this post:
 
@@ -30,7 +30,7 @@ Instead, it should prove: **"Here is how an organization already invested in Azu
 
 As we designed our end-to-end reference implementation, we structured the architecture around three distinct acts. Your Databricks and Fabric connectivity foundation is **Act 1**—the essential 1/3 that unlocks the entire downstream AI and user experience:
 
-![The Modern Azure Journey: 3-Act Architecture Diagram with Official Azure Databricks, Microsoft Fabric, OneLake, Fabric IQ, and Microsoft Foundry Icons](./images/3-act-architecture-diagram.svg)
+![Unity Catalog Meets OneLake: 3-Act Architecture Blueprint with Official Azure Databricks, Microsoft Fabric, OneLake, Fabric IQ, and Microsoft Foundry Icons](./images/3-act-architecture-diagram.svg)
 
 <details>
 <summary><b>View Mermaid Architecture Source (with Official Service Icons)</b></summary>

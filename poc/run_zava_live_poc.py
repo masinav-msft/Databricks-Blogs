@@ -118,7 +118,7 @@ def ask_foundry_agent(foundry_token: str, question: str, fabric_context: dict) -
 
 def main():
     print("=" * 98)
-    print(" THE MODERN AZURE JOURNEY: ENTERPRISE-SCALE ZAVA_* E2E POC (405,050 ROWS | GPT-5.5)")
+    print(" UNITY CATALOG MEETS ONELAKE: ENTERPRISE-SCALE ZAVA_* E2E POC (405,050 ROWS | GPT-5.5)")
     print(f" Foundry: {FOUNDRY_ACCOUNT} -> {FOUNDRY_PROJECT} -> {FOUNDRY_AGENT_NAME} ({FOUNDRY_DEPLOYMENT})")
     print("=" * 98)
 

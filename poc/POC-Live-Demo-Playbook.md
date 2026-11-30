@@ -1,8 +1,8 @@
-# Enterprise-Scale Customer POC & Live Demo Playbook: The Modern Azure Journey (`Zava_*` Nomenclature | 405,050 Rows | `gpt-5.5`)
+# Enterprise-Scale Customer POC & Live Demo Playbook: Unity Catalog Meets OneLake (`Zava_*` Nomenclature | 405,050 Rows | `gpt-5.5`)
 
 *Deployed & Verified in Sandbox Environment: `admin@MngEnvMCAP927255.onmicrosoft.com`*
 
-![The Modern Azure Journey: 3-Act Architecture Diagram](../images/3-act-architecture-diagram.svg)
+![Unity Catalog Meets OneLake: 3-Act Architecture Blueprint](../images/3-act-architecture-diagram.svg)
 
 ---
 
