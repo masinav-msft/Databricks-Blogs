@@ -1,3 +1,5 @@
+![Unity Catalog Meets OneLake — Blog Cover Banner](./images/blog-cover-banner.png)
+
 # Unity Catalog Meets OneLake: A Practical Blueprint for Zero-Copy Data, Fabric IQ, and Microsoft Foundry Agents
 
 *Published: November 2026 | Technical Architecture & Interoperability Guide*

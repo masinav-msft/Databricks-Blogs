@@ -1,0 +1,250 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-label="Unity Catalog Meets OneLake: Zero-Copy Data, Fabric IQ, and Microsoft Foundry Agents">
+  <defs>
+    <style>
+      .f { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+      .eyebrow { font-size: 16px; font-weight: 700; letter-spacing: 2.6px; fill: #38BDF8; }
+      .h1 { font-size: 62px; font-weight: 700; fill: #FFFFFF; letter-spacing: -0.8px; }
+      .h1-accent { font-size: 62px; font-weight: 700; fill: url(#textAccent); letter-spacing: -0.8px; }
+      .subtitle { font-size: 25px; font-weight: 400; fill: #CBD5E1; }
+      .act-pill { font-size: 12.5px; font-weight: 700; letter-spacing: 1.2px; }
+      .card-name { font-size: 19.5px; font-weight: 700; fill: #F8FAFC; }
+      .card-role { font-size: 12.5px; font-weight: 600; letter-spacing: 0.9px; fill: #94A3B8; }
+      .card-tag { font-size: 13px; font-weight: 500; fill: #CBD5E1; }
+      .badge-txt { font-size: 13.5px; font-weight: 600; fill: #E2E8F0; letter-spacing: 0.3px; }
+      .conn-txt { font-size: 10.5px; font-weight: 700; letter-spacing: 0.8px; }
+    </style>
+
+    <!-- Rich Dark Azure / Fabric Mesh Background -->
+    <linearGradient id="bgBase" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050B18"/>
+      <stop offset="48%" stop-color="#0A162E"/>
+      <stop offset="100%" stop-color="#071B2E"/>
+    </linearGradient>
+
+    <radialGradient id="glowDatabricks" cx="16%" cy="76%" r="38%">
+      <stop offset="0%" stop-color="#FF3621" stop-opacity="0.22"/>
+      <stop offset="60%" stop-color="#FF3621" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#FF3621" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="glowFabric" cx="50%" cy="68%" r="42%">
+      <stop offset="0%" stop-color="#14B8A6" stop-opacity="0.24"/>
+      <stop offset="60%" stop-color="#0EA5E9" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#0EA5E9" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="glowFoundry" cx="84%" cy="34%" r="45%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.30"/>
+      <stop offset="55%" stop-color="#3B82F6" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#3B82F6" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="textAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#2DD4BF"/>
+      <stop offset="100%" stop-color="#818CF8"/>
+    </linearGradient>
+
+    <linearGradient id="cardGlass" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1E293B" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="0.95"/>
+    </linearGradient>
+
+    <linearGradient id="iconWell" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.99"/>
+      <stop offset="100%" stop-color="#F1F5F9" stop-opacity="0.96"/>
+    </linearGradient>
+
+    <pattern id="techGrid" width="64" height="64" patternUnits="userSpaceOnUse">
+      <path d="M 64 0 L 0 0 0 64" fill="none" stroke="#38BDF8" stroke-width="0.7" stroke-opacity="0.06"/>
+    </pattern>
+
+    <filter id="cardShadow" x="-12%" y="-12%" width="124%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#020617" flood-opacity="0.65"/>
+    </filter>
+
+    <!-- Arrowhead Markers -->
+    <marker id="arrTealEnd" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 1 1.5 L 10 6 L 1 10.5 z" fill="#2DD4BF"/>
+    </marker>
+    <marker id="arrTealStart" viewBox="0 0 12 12" refX="3" refY="6" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 11 1.5 L 2 6 L 11 10.5 z" fill="#2DD4BF"/>
+    </marker>
+    <marker id="arrSkyEnd" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 1 1.5 L 10 6 L 1 10.5 z" fill="#38BDF8"/>
+    </marker>
+    <marker id="arrIndigoEnd" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 1 1.5 L 10 6 L 1 10.5 z" fill="#818CF8"/>
+    </marker>
+    <marker id="arrBlueEnd" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 1 1.5 L 10 6 L 1 10.5 z" fill="#60A5FA"/>
+    </marker>
+  </defs>
+
+  <!-- Base Canvas + Ambient Glows + Subtle Grid -->
+  <rect width="1600" height="900" fill="url(#bgBase)"/>
+  <rect width="1600" height="900" fill="url(#glowDatabricks)"/>
+  <rect width="1600" height="900" fill="url(#glowFabric)"/>
+  <rect width="1600" height="900" fill="url(#glowFoundry)"/>
+  <rect width="1600" height="900" fill="url(#techGrid)"/>
+
+  <!-- Decorative Subtle Light Arcs in Upper Right -->
+  <path d="M 980 -60 C 1180 120, 1380 220, 1660 190" fill="none" stroke="url(#textAccent)" stroke-width="2" stroke-opacity="0.28"/>
+  <path d="M 1060 -90 C 1240 90, 1420 170, 1680 130" fill="none" stroke="#818CF8" stroke-width="1.2" stroke-opacity="0.18"/>
+
+  <!-- Top Accent Line -->
+  <rect x="0" y="0" width="1600" height="6" fill="url(#textAccent)"/>
+
+  <!-- ===================================================================== -->
+  <!-- TOP EDITORIAL HERO SECTION                                            -->
+  <!-- ===================================================================== -->
+
+  <!-- Microsoft 4-Square Emblem + Eyebrow Category -->
+  <g transform="translate(96, 74)">
+    <rect x="0" y="0" width="10" height="10" fill="#F25022"/>
+    <rect x="12" y="0" width="10" height="10" fill="#7FBA00"/>
+    <rect x="0" y="12" width="10" height="10" fill="#00A4EF"/>
+    <rect x="12" y="12" width="10" height="10" fill="#FFB900"/>
+    <text x="36" y="17" class="f eyebrow">ANALYTICS ON AZURE  &#8226;  ARCHITECTURE BLUEPRINT</text>
+  </g>
+
+  <!-- Main Headline -->
+  <text x="96" y="174" class="f h1">Unity Catalog <tspan class="h1-accent">Meets OneLake</tspan></text>
+  <text x="96" y="230" class="f subtitle">A Practical Blueprint for Zero-Copy Data, Fabric IQ, and Microsoft Foundry Agents</text>
+
+  <!-- 3-Act Summary Pills -->
+  <g transform="translate(96, 266)">
+    <rect x="0" y="0" width="218" height="38" rx="19" fill="#0F172A" fill-opacity="0.88" stroke="#FF3621" stroke-width="1.5" stroke-opacity="0.8"/>
+    <circle cx="22" cy="19" r="5" fill="#FF3621"/>
+    <text x="36" y="24" class="f badge-txt">1/3  Zero-Copy Data</text>
+
+    <text x="233" y="24" class="f badge-txt" fill="#64748B">&#8594;</text>
+
+    <rect x="256" y="0" width="248" height="38" rx="19" fill="#0F172A" fill-opacity="0.88" stroke="#2DD4BF" stroke-width="1.5" stroke-opacity="0.85"/>
+    <circle cx="278" cy="19" r="5" fill="#2DD4BF"/>
+    <text x="292" y="24" class="f badge-txt">2/3  Fabric IQ Context</text>
+
+    <text x="519" y="24" class="f badge-txt" fill="#64748B">&#8594;</text>
+
+    <rect x="542" y="0" width="252" height="38" rx="19" fill="#0F172A" fill-opacity="0.88" stroke="#818CF8" stroke-width="1.5" stroke-opacity="0.85"/>
+    <circle cx="564" cy="19" r="5" fill="#818CF8"/>
+    <text x="578" y="24" class="f badge-txt">3/3  Foundry &amp; Copilot</text>
+  </g>
+
+  <!-- Subtle Divider Bar -->
+  <line x1="96" y1="344" x2="1504" y2="344" stroke="#334155" stroke-width="1" stroke-opacity="0.6"/>
+
+  <!-- ===================================================================== -->
+  <!-- 5 OFFICIAL PRODUCT CARDS                                              -->
+  <!-- ===================================================================== -->
+
+  <!-- CARD 1: Azure Databricks (x=96, w=224) -->
+  <g transform="translate(96, 396)" filter="url(#cardShadow)">
+    <rect x="0" y="0" width="224" height="386" rx="20" fill="url(#cardGlass)" stroke="#FF3621" stroke-width="1.8" stroke-opacity="0.8"/>
+    <rect x="0" y="0" width="224" height="6" rx="3" fill="#FF3621"/>
+    <rect x="58" y="26" width="108" height="24" rx="12" fill="#FF3621" fill-opacity="0.18" stroke="#FF3621" stroke-width="1" stroke-opacity="0.5"/>
+    <text x="112" y="42" text-anchor="middle" class="f act-pill" fill="#FF7A6B">ACT 1 &#8226; DATA</text>
+    <rect x="56" y="72" width="112" height="112" rx="26" fill="url(#iconWell)"/>
+    <image href="data:image/svg+xml;base64,PHN2ZyBpZD0iYjFlNzE0NzktMjEzOC00NGUwLWFkZjAtMDJmZTlmZWQ1YzFlIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxOCIgaGVpZ2h0PSIxOCIgdmlld0JveD0iMCAwIDE4IDE4Ij48cGF0aCBkPSJNMS4xNTUsNC45M3YuNTEyTDksOS44NjhsNy4wMDYtMy45NTcsMCwxLjZMOSwxMS40OTEsMS41NSw3LjI1OGwtLjM5NS4yMlYxMC41NEw5LDE0Ljk1NWw3LjAwNi0zLjk0MiwwLDEuNTg2TDksMTYuNTgxLDEuNTUsMTIuMzQ3bC0uMzk1LjIydi41MTlMOSwxNy41bDcuODQ1LTQuNDE0VjEwLjAyMWwtLjQtLjIxOEw5LDE0LjAzNiwxLjk5MiwxMC4wNTRWOC40NzZMOSwxMi40MTQsMTYuODQ1LDhWNC45NzhsLS40LS4yMTlMOSw4Ljk5MywyLjM1Miw1LjIxNSw5LDEuNDZsNS40NzYsMy4wOTQuNDc5LS4yNjlWMy44NjNMOSwuNVoiIGZpbGw9IiNmZjM2MjEiIC8+PC9zdmc+" x="76" y="92" width="72" height="72"/>
+    <text x="112" y="222" text-anchor="middle" class="f card-name">Azure Databricks</text>
+    <text x="112" y="247" text-anchor="middle" class="f card-role">UNITY CATALOG</text>
+    <line x1="28" y1="270" x2="196" y2="270" stroke="#334155" stroke-width="1"/>
+    <text x="112" y="302" text-anchor="middle" class="f card-tag">Medallion Lakehouse</text>
+    <text x="112" y="328" text-anchor="middle" class="f card-tag">DLT &amp; Lakeflow</text>
+    <text x="112" y="354" text-anchor="middle" class="f card-tag">Existing Investment</text>
+  </g>
+
+  <!-- CARD 2: Microsoft Fabric & OneLake (x=392, w=224) -->
+  <g transform="translate(392, 396)" filter="url(#cardShadow)">
+    <rect x="0" y="0" width="224" height="386" rx="20" fill="url(#cardGlass)" stroke="#14B8A6" stroke-width="1.8" stroke-opacity="0.85"/>
+    <rect x="0" y="0" width="224" height="6" rx="3" fill="#14B8A6"/>
+    <rect x="58" y="26" width="108" height="24" rx="12" fill="#14B8A6" fill-opacity="0.18" stroke="#14B8A6" stroke-width="1" stroke-opacity="0.5"/>
+    <text x="112" y="42" text-anchor="middle" class="f act-pill" fill="#5EEAD4">ACT 1 &#8226; DATA</text>
+    <rect x="38" y="72" width="148" height="112" rx="26" fill="url(#iconWell)"/>
+    <image href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0OCIgaGVpZ2h0PSI0OCIgdmlld0JveD0iMCAwIDQ4IDQ4IiBmaWxsPSJjdXJyZW50Q29sb3IiPjxwYXRoIGZpbGw9InVybCgjaTdmYTFjMS1hKSIgZmlsbC1ydWxlPSJldmVub2RkIiBkPSJtNS42NCAzMS42LS41ODYgMi4xNDRjLS4yMTguNjg1LS41MjQgMS42OTMtLjY4OSAyLjU5YTUuNjMgNS42MyAwIDAgMCA0LjYzOCA3LjU4OGMuNzkyLjExNCAxLjY4OC4xMDggMi42OTItLjA0bDQuNjEzLS42MzZhMi45MiAyLjkyIDAgMCAwIDIuNDIxLTIuMTI3bDMuMTc1LTExLjY2Mkw1LjY0IDMxLjU5OVoiIGNsaXAtcnVsZT0iZXZlbm9kZCIvPjxwYXRoIGZpbGw9InVybCgjaTdmYTFjMS1iKSIgZD0iTTEwLjE0IDMyLjE1MmMtNC44NjMuNzUzLTUuODYxIDQuNDIzLTUuODYxIDQuNDIzbDQuNjU2LTE3LjExIDI0LjMzMy0zLjI5Mi0zLjMxOCAxMi4wNTJhMS43MSAxLjcxIDAgMCAxLTEuMzg4IDEuMjQ0bC0uMTM2LjAyMi0xOC40MjMgMi42ODR6Ii8+PHBhdGggZmlsbD0idXJsKCNpN2ZhMWMxLWMpIiBmaWxsLW9wYWNpdHk9Ii44IiBkPSJNMTAuMTQgMzIuMTUyYy00Ljg2My43NTMtNS44NjEgNC40MjMtNS44NjEgNC40MjNsNC42NTYtMTcuMTEgMjQuMzMzLTMuMjkyLTMuMzE4IDEyLjA1MmExLjcxIDEuNzEgMCAwIDEtMS4zODggMS4yNDRsLS4xMzYuMDIyLTE4LjQyMyAyLjY4NHoiLz48cGF0aCBmaWxsPSJ1cmwoI2k3ZmExYzEtZCkiIGQ9Im0xMi44OTkgMjEuMjM1IDI2LjkzOC0zLjk4YTEuNiAxLjYgMCAwIDAgMS4zMjMtMS4xN2wyLjc4LTEwLjA2YTEuNTk1IDEuNTk1IDAgMCAwLTEuNzQtMi4wMTJMMTYuNDk4IDcuODFhNy4xOSA3LjE5IDAgMCAwLTUuNzc3IDUuMTkzTDcuMDEzIDI2LjQzOGMuNzQ0LTIuNzE3IDEuMjAyLTQuMzU1IDUuODg2LTUuMjAzIi8+PHBhdGggZmlsbD0idXJsKCNpN2ZhMWMxLWUpIiBkPSJtMTIuODk5IDIxLjIzNSAyNi45MzgtMy45OGExLjYgMS42IDAgMCAwIDEuMzIzLTEuMTdsMi43OC0xMC4wNmExLjU5NSAxLjU5NSAwIDAgMC0xLjc0LTIuMDEyTDE2LjQ5OCA3LjgxYTcuMTkgNy4xOSAwIDAgMC01Ljc3NyA1LjE5M0w3LjAxMyAyNi40MzhjLjc0NC0yLjcxNyAxLjIwMi00LjM1NSA1Ljg4Ni01LjIwMyIvPjxwYXRoIGZpbGw9InVybCgjaTdmYTFjMS1mKSIgZmlsbC1vcGFjaXR5PSIuNCIgZD0ibTEyLjg5OSAyMS4yMzUgMjYuOTM4LTMuOThhMS42IDEuNiAwIDAgMCAxLjMyMy0xLjE3bDIuNzgtMTAuMDZhMS41OTUgMS41OTUgMCAwIDAtMS43NC0yLjAxMkwxNi40OTggNy44MWE3LjE5IDcuMTkgMCAwIDAtNS43NzcgNS4xOTNMNy4wMTMgMjYuNDM4Yy43NDQtMi43MTcgMS4yMDItNC4zNTUgNS44ODYtNS4yMDMiLz48cGF0aCBmaWxsPSJ1cmwoI2k3ZmExYzEtZykiIGQ9Ik0xMi44OTkgMjEuMjM2Yy0zLjkwMS43MDYtNC44NyAxLjk2Mi01LjUxNCAzLjkzMkw0LjI3OSAzNi41NzdzLjk5Mi0zLjYzMyA1Ljc5Ni00LjQxbDE4LjM1Mi0yLjY3My4xMzYtLjAyMmExLjcxIDEuNzEgMCAwIDAgMS4zODgtMS4yNDRsMi43My05LjkxNXoiLz48cGF0aCBmaWxsPSJ1cmwoI2k3ZmExYzEtaCkiIGZpbGwtb3BhY2l0eT0iLjIiIGQ9Ik0xMi44OTkgMjEuMjM2Yy0zLjkwMS43MDYtNC44NyAxLjk2Mi01LjUxNCAzLjkzMkw0LjI3OSAzNi41NzdzLjk5Mi0zLjYzMyA1Ljc5Ni00LjQxbDE4LjM1Mi0yLjY3My4xMzYtLjAyMmExLjcxIDEuNzEgMCAwIDAgMS4zODgtMS4yNDRsMi43My05LjkxNXoiLz48cGF0aCBmaWxsPSJ1cmwoI2k3ZmExYzEtaSkiIGZpbGwtcnVsZT0iZXZlbm9kZCIgZD0iTTEwLjA3NSAzMi4xNjdjLTQuMDYuNjU3LTUuMzkyIDMuMzQ1LTUuNzEgNC4xNjRhNS42MyA1LjYzIDAgMCAwIDQuNjM4IDcuNTljLjc5Mi4xMTQgMS42ODguMTA4IDIuNjkyLS4wMzlsNC42MTMtLjYzN2EyLjkyIDIuOTIgMCAwIDAgMi40MjEtMi4xMjdsMi44OTQtMTAuNjMzLTExLjU0NyAxLjY4M3oiIGNsaXAtcnVsZT0iZXZlbm9kZCIvPjxkZWZzPjxsaW5lYXJHcmFkaWVudCBpZD0iaTdmYTFjMS1hIiB4MT0iMTIuOTUzIiB4Mj0iMTIuOTUzIiB5MT0iNDQuMDAxIiB5Mj0iMjkuNDU3IiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+PHN0b3Agb2Zmc2V0PSIuMDU2IiBzdG9wLWNvbG9yPSIjMkFBQzk0Ii8+PHN0b3Agb2Zmc2V0PSIuMTU1IiBzdG9wLWNvbG9yPSIjMjM5Qzg3Ii8+PHN0b3Agb2Zmc2V0PSIuMzcyIiBzdG9wLWNvbG9yPSIjMTc3RTcxIi8+PHN0b3Agb2Zmc2V0PSIuNTg4IiBzdG9wLWNvbG9yPSIjMEU2OTYxIi8+PHN0b3Agb2Zmc2V0PSIuNzk5IiBzdG9wLWNvbG9yPSIjMDk1RDU3Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMDg1OTU0Ii8+PC9saW5lYXJHcmFkaWVudD48bGluZWFyR3JhZGllbnQgaWQ9Imk3ZmExYzEtYiIgeDE9IjMxLjMzMSIgeDI9IjE3LjI4NiIgeTE9IjMzLjQ0OCIgeTI9IjE4LjE3MyIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPjxzdG9wIG9mZnNldD0iLjA0MiIgc3RvcC1jb2xvcj0iI0FCRTg4RSIvPjxzdG9wIG9mZnNldD0iLjU0OSIgc3RvcC1jb2xvcj0iIzJBQUE5MiIvPjxzdG9wIG9mZnNldD0iLjkwNiIgc3RvcC1jb2xvcj0iIzExNzg2NSIvPjwvbGluZWFyR3JhZGllbnQ+PGxpbmVhckdyYWRpZW50IGlkPSJpN2ZhMWMxLWMiIHgxPSItMy4xODIiIHgyPSIxMC4xODMiIHkxPSIzMi43MDYiIHkyPSIyOC4xNDgiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj48c3RvcCBzdG9wLWNvbG9yPSIjNkFENkY5Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjNkFENkY5IiBzdG9wLW9wYWNpdHk9IjAiLz48L2xpbmVhckdyYWRpZW50PjxsaW5lYXJHcmFkaWVudCBpZD0iaTdmYTFjMS1kIiB4MT0iNy4wMTMiIHgyPSI0Mi41ODkiIHkxPSIxNS4yMTkiIHkyPSIxNS4yMTkiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj48c3RvcCBvZmZzZXQ9Ii4wNDMiIHN0b3AtY29sb3I9IiMyNUZGRDQiLz48c3RvcCBvZmZzZXQ9Ii44NzQiIHN0b3AtY29sb3I9IiM1NUREQjkiLz48L2xpbmVhckdyYWRpZW50PjxsaW5lYXJHcmFkaWVudCBpZD0iaTdmYTFjMS1lIiB4MT0iNy4wMTMiIHgyPSIzOS4wNiIgeTE9IjEwLjI0NyIgeTI9IjI1LjEyOCIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPjxzdG9wIHN0b3AtY29sb3I9IiM2QUQ2RjkiLz48c3RvcCBvZmZzZXQ9Ii4yMyIgc3RvcC1jb2xvcj0iIzYwRTlEMCIvPjxzdG9wIG9mZnNldD0iLjY1MSIgc3RvcC1jb2xvcj0iIzZERTlCQiIvPjxzdG9wIG9mZnNldD0iLjk5NCIgc3RvcC1jb2xvcj0iI0FCRTg4RSIvPjwvbGluZWFyR3JhZGllbnQ+PGxpbmVhckdyYWRpZW50IGlkPSJpN2ZhMWMxLWYiIHgxPSI5Ljk3OCIgeDI9IjI3LjQwNCIgeTE9IjEzLjAzMSIgeTI9IjE2Ljg4NSIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPjxzdG9wIHN0b3AtY29sb3I9IiNmZmYiIHN0b3Atb3BhY2l0eT0iMCIvPjxzdG9wIG9mZnNldD0iLjQ1OSIgc3RvcC1jb2xvcj0iI2ZmZiIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2ZmZiIgc3RvcC1vcGFjaXR5PSIwIi8+PC9saW5lYXJHcmFkaWVudD48bGluZWFyR3JhZGllbnQgaWQ9Imk3ZmExYzEtZyIgeDE9IjE1Ljc1NiIgeDI9IjE2LjE2OCIgeTE9IjI3Ljk2IiB5Mj0iMTUuNzQiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj48c3RvcCBvZmZzZXQ9Ii4yMDUiIHN0b3AtY29sb3I9IiMwNjNEM0IiIHN0b3Atb3BhY2l0eT0iMCIvPjxzdG9wIG9mZnNldD0iLjU4NiIgc3RvcC1jb2xvcj0iIzA2M0QzQiIgc3RvcC1vcGFjaXR5PSIuMjM3Ii8+PHN0b3Agb2Zmc2V0PSIuODcyIiBzdG9wLWNvbG9yPSIjMDYzRDNCIiBzdG9wLW9wYWNpdHk9Ii43NSIvPjwvbGluZWFyR3JhZGllbnQ+PGxpbmVhckdyYWRpZW50IGlkPSJpN2ZhMWMxLWgiIHgxPSIyLjgxIiB4Mj0iMTcuNzAxIiB5MT0iMjYuNzQ0IiB5Mj0iMjkuNTQ1IiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+PHN0b3Agc3RvcC1jb2xvcj0iI2ZmZiIgc3RvcC1vcGFjaXR5PSIwIi8+PHN0b3Agb2Zmc2V0PSIuNDU5IiBzdG9wLWNvbG9yPSIjZmZmIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjZmZmIiBzdG9wLW9wYWNpdHk9IjAiLz48L2xpbmVhckdyYWRpZW50PjxsaW5lYXJHcmFkaWVudCBpZD0iaTdmYTFjMS1pIiB4MT0iMTMuNTY3IiB4Mj0iMTAuNjYyIiB5MT0iMzkuOTciIHkyPSIyNS43NjQiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj48c3RvcCBvZmZzZXQ9Ii4wNjQiIHN0b3AtY29sb3I9IiMwNjNEM0IiIHN0b3Atb3BhY2l0eT0iMCIvPjxzdG9wIG9mZnNldD0iLjE3IiBzdG9wLWNvbG9yPSIjMDYzRDNCIiBzdG9wLW9wYWNpdHk9Ii4xMzUiLz48c3RvcCBvZmZzZXQ9Ii41NjIiIHN0b3AtY29sb3I9IiMwNjNEM0IiIHN0b3Atb3BhY2l0eT0iLjU5OSIvPjxzdG9wIG9mZnNldD0iLjg1IiBzdG9wLWNvbG9yPSIjMDYzRDNCIiBzdG9wLW9wYWNpdHk9Ii45Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMDYzRDNCIi8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PC9zdmc+" x="50" y="96" width="60" height="60"/>
+    <line x1="116" y1="92" x2="116" y2="164" stroke="#CBD5E1" stroke-width="1.5"/>
+    <image href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0OCIgaGVpZ2h0PSI0OCIgdmlld0JveD0iMCAwIDQ4IDQ4IiBmaWxsPSJjdXJyZW50Q29sb3IiPjxwYXRoIGZpbGw9InVybCgjaTg4NWRlOS1hKSIgZD0iTTIyLjIxIDMyLjU0MWM1LjQ4Ni0zLjE2NyA3LjI5Mi0xMC4zMTIgNC4wMzMtMTUuOTU3LTMuMjYtNS42NDUtMTAuMzUtNy42NTQtMTUuODM3LTQuNDg2UzMuMTEzIDIyLjQxMSA2LjM3MyAyOC4wNTZzMTAuMzUgNy42NTMgMTUuODM2IDQuNDg1WiIvPjxwYXRoIGZpbGw9InVybCgjaTg4NWRlOS1iKSIgZD0iTTI5LjM3MSAxNi43MTVjMi44NDktMi44NSAyLjc4MS03LjUzNy0uMTUyLTEwLjQ2OC0yLjkzMi0yLjkzMi03LjYyLTIuOTk4LTEwLjQ2OC0uMTQ4LTIuODQ5IDIuODUtMi43OCA3LjUzNi4xNTIgMTAuNDY4IDIuOTMzIDIuOTMxIDcuNjIgMi45OTggMTAuNDY4LjE0OCIvPjxwYXRoIGZpbGw9InVybCgjaTg4NWRlOS1jKSIgZD0iTTI2LjI5OSA0My4yMmM5LjQ4NyAwIDE3LjE3OC03LjY5MiAxNy4xNzgtMTcuMThTMzUuNzg3IDguODYyIDI2LjI5OSA4Ljg2MiA5LjEyIDE2LjU1MyA5LjEyIDI2LjA0MXM3LjY5MSAxNy4xNzggMTcuMTc5IDE3LjE3OFoiLz48cGF0aCBmaWxsPSJ1cmwoI2k4ODVkZTktZCkiIGZpbGwtcnVsZT0iZXZlbm9kZCIgZD0iTTE5LjU2OSA1LjM4N2MtMTAuMDg1IDYuMjMtMTMuNjEgMTkuMzUtNy44MTUgMjkuODQ1cS41ODUgMS4wNjcgMS4yNzQgMi4wMzlsLjQ1LjA2OSA5Ljk2NiAzLjMyNyA5LjQ2OC02LjM0M2MtMS41ODUuMDUtOC4xOC0zLjY5My0xMi40OS0xMS44NzItNS40LTEwLjI0OC0zLjE3My0xNC45ODItLjg0My0xNy4wNjV6IiBjbGlwLXJ1bGU9ImV2ZW5vZGQiLz48cGF0aCBmaWxsPSJ1cmwoI2k4ODVkZTktZSkiIGZpbGwtb3BhY2l0eT0iLjIiIGZpbGwtcnVsZT0iZXZlbm9kZCIgZD0iTTE5LjU2OSA1LjM4N2MtMTAuMDg1IDYuMjMtMTMuNjEgMTkuMzUtNy44MTUgMjkuODQ1cS41ODUgMS4wNjcgMS4yNzQgMi4wMzlsLjQ1LjA2OSA5Ljk2NiAzLjMyNyA5LjQ2OC02LjM0M2MtMS41ODUuMDUtOC4xOC0zLjY5My0xMi40OS0xMS44NzItNS40LTEwLjI0OC0zLjE3My0xNC45ODItLjg0My0xNy4wNjV6IiBjbGlwLXJ1bGU9ImV2ZW5vZGQiLz48cGF0aCBmaWxsPSJ1cmwoI2k4ODVkZTktZikiIGZpbGwtcnVsZT0iZXZlbm9kZCIgZD0iTTM5LjM2NCAzNy4xOTdhMTcuMjQgMTcuMjQgMCAwIDAgMy42MzgtNy4xMDljLTEuNzA4LTQuODc3LTguNTgtNi4yNS0xMi4zNC0yLjQzMy0yLjg4OSAyLjkyNy01Ljg5IDUuMzg1LTguMTQ2IDUuODI1QzkuNDY5IDM2LjA0MSAzLjkxOSAyNS4yODcgNC44NzMgMjAuMzM5YTE5LjggMTkuOCAwIDAgMCAuMDUgNy43M0M3LjExOSAzOC44MzEgMTcuNjE5IDQ1Ljc3MSAyOC4zOCA0My41NzRhMTkuOCAxOS44IDAgMCAwIDguNzI3LTQuMThzLjA0LS4wMy4wNTQtLjA0NWEyMCAyMCAwIDAgMCAyLjIwMi0yLjE1N3oiIGNsaXAtcnVsZT0iZXZlbm9kZCIvPjxkZWZzPjxyYWRpYWxHcmFkaWVudCBpZD0iaTg4NWRlOS1jIiBjeD0iMCIgY3k9IjAiIHI9IjEiIGdyYWRpZW50VHJhbnNmb3JtPSJyb3RhdGUoMTM0LjgzIDE4LjIxNyA4LjA0NClzY2FsZSgyNS44OTI1IDMzLjQwMzMpIiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+PHN0b3Agb2Zmc2V0PSIuMzkiIHN0b3AtY29sb3I9IiMwMjhGREMiLz48c3RvcCBvZmZzZXQ9Ii41OSIgc3RvcC1jb2xvcj0iIzAwNzhENCIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzFBNTA4QiIvPjwvcmFkaWFsR3JhZGllbnQ+PHJhZGlhbEdyYWRpZW50IGlkPSJpODg1ZGU5LWQiIGN4PSIwIiBjeT0iMCIgcj0iMSIgZ3JhZGllbnRUcmFuc2Zvcm09InJvdGF0ZSgxMzkuNDQgMTIuNjMyIDEzLjg5NSlzY2FsZSgyMy4zMDA2IDI4Ljc0OTUpIiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+PHN0b3Agb2Zmc2V0PSIuNDYiIHN0b3AtY29sb3I9IiM0MEQ5RkEiLz48c3RvcCBvZmZzZXQ9Ii45IiBzdG9wLWNvbG9yPSIjMDA5NUU2Ii8+PC9yYWRpYWxHcmFkaWVudD48cmFkaWFsR3JhZGllbnQgaWQ9Imk4ODVkZTktZSIgY3g9IjAiIGN5PSIwIiByPSIxIiBncmFkaWVudFRyYW5zZm9ybT0ibWF0cml4KC0yLjY1MzA4IDI0LjU4MTg0IC0xNy40NTgzMSAtMS44ODQyNSAxOC40MDggMTEuMjY0KSIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPjxzdG9wIG9mZnNldD0iLjc3IiBzdG9wLW9wYWNpdHk9IjAiLz48c3RvcCBvZmZzZXQ9IjEiLz48L3JhZGlhbEdyYWRpZW50PjxyYWRpYWxHcmFkaWVudCBpZD0iaTg4NWRlOS1mIiBjeD0iMCIgY3k9IjAiIHI9IjEiIGdyYWRpZW50VHJhbnNmb3JtPSJyb3RhdGUoODUuOTcgLS43NDMgMzAuOTU5KXNjYWxlKDM4LjQ3NDkgNzAuMTU3OCkiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj48c3RvcCBvZmZzZXQ9Ii4xIiBzdG9wLWNvbG9yPSIjQkRGNUZGIi8+PHN0b3Agb2Zmc2V0PSIuNDciIHN0b3AtY29sb3I9IiM0MEQ5RkEiLz48L3JhZGlhbEdyYWRpZW50PjxsaW5lYXJHcmFkaWVudCBpZD0iaTg4NWRlOS1hIiB4MT0iMzkuNTA5IiB4Mj0iNC40NDgiIHkxPSIxNi45NzMiIHkyPSIyNS4wNTgiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj48c3RvcCBvZmZzZXQ9Ii4yIiBzdG9wLWNvbG9yPSIjMDI4RkRDIi8+PHN0b3Agb2Zmc2V0PSIuNTEiIHN0b3AtY29sb3I9IiMwMDc4RDQiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMwQjMxNUIiLz48L2xpbmVhckdyYWRpZW50PjxsaW5lYXJHcmFkaWVudCBpZD0iaTg4NWRlOS1iIiB4MT0iNDEuOTk1IiB4Mj0iMTguODMxIiB5MT0iMjcuODQxIiB5Mj0iNi42MTIiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj48c3RvcCBvZmZzZXQ9Ii4wNCIgc3RvcC1jb2xvcj0iIzAyOEZEQyIvPjxzdG9wIG9mZnNldD0iLjQ2IiBzdG9wLWNvbG9yPSIjMDA3OEQ0Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMEIzMTVCIi8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PC9zdmc+" x="122" y="98" width="54" height="54"/>
+    <text x="112" y="222" text-anchor="middle" class="f card-name">Fabric &amp; OneLake</text>
+    <text x="112" y="247" text-anchor="middle" class="f card-role">UNIFIED LAKEHOUSE</text>
+    <line x1="28" y1="270" x2="196" y2="270" stroke="#334155" stroke-width="1"/>
+    <text x="112" y="302" text-anchor="middle" class="f card-tag">Mirrored Unity Catalog</text>
+    <text x="112" y="328" text-anchor="middle" class="f card-tag">OneLake Federation</text>
+    <text x="112" y="354" text-anchor="middle" class="f card-tag">Direct Lake Storage</text>
+  </g>
+
+  <!-- CARD 3: Fabric IQ (x=688, w=224) -->
+  <g transform="translate(688, 396)" filter="url(#cardShadow)">
+    <rect x="0" y="0" width="224" height="386" rx="20" fill="url(#cardGlass)" stroke="#0EA5E9" stroke-width="1.8" stroke-opacity="0.85"/>
+    <rect x="0" y="0" width="224" height="6" rx="3" fill="#0EA5E9"/>
+    <rect x="34" y="26" width="156" height="24" rx="12" fill="#0EA5E9" fill-opacity="0.18" stroke="#0EA5E9" stroke-width="1" stroke-opacity="0.5"/>
+    <text x="112" y="42" text-anchor="middle" class="f act-pill" fill="#7DD3FC">ACT 2 &#8226; INTELLIGENCE</text>
+    <rect x="56" y="72" width="112" height="112" rx="26" fill="url(#iconWell)"/>
+    <image href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0OCIgaGVpZ2h0PSI0OCIgdmlld0JveD0iMCAwIDQ4IDQ4Ij4NCiAgPGRlZnM+DQogICAgPGxpbmVhckdyYWRpZW50IGlkPSJmaXFUaWxlVG9wIiB4MT0iMTAiIHkxPSI0IiB4Mj0iMzgiIHkyPSI0NCIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPg0KICAgICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iI0ZGRkZGRiIvPg0KICAgICAgPHN0b3Agb2Zmc2V0PSI2NSUiIHN0b3AtY29sb3I9IiNGOEZBRkMiLz4NCiAgICAgIDxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iI0UyRThGMCIvPg0KICAgIDwvbGluZWFyR3JhZGllbnQ+DQogICAgPGxpbmVhckdyYWRpZW50IGlkPSJmaXFUaWxlQm9yZGVyIiB4MT0iOCIgeTE9IjIiIHgyPSI0MCIgeTI9IjQ2IiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+DQogICAgICA8c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjRTJFOEYwIi8+DQogICAgICA8c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiNDQkQ1RTEiLz4NCiAgICA8L2xpbmVhckdyYWRpZW50Pg0KICAgIDxmaWx0ZXIgaWQ9ImZpcURyb3AiIHg9Ii0xMCUiIHk9Ii0xMCUiIHdpZHRoPSIxMjAlIiBoZWlnaHQ9IjEyNSUiPg0KICAgICAgPGZlRHJvcFNoYWRvdyBkeD0iMCIgZHk9IjIiIHN0ZERldmlhdGlvbj0iMiIgZmxvb2QtY29sb3I9IiMwRjE3MkEiIGZsb29kLW9wYWNpdHk9IjAuMTQiLz4NCiAgICA8L2ZpbHRlcj4NCiAgPC9kZWZzPg0KICA8IS0tIDNEIFJvdW5kZWQgSGV4YWdvbmFsIElRIFRpbGUgKG1hdGNoaW5nIFdvcmsgSVEgLyBGb3VuZHJ5IElRIC8gRmFicmljIElRIGljb24gZmFtaWx5KSAtLT4NCiAgPHBhdGggZmlsdGVyPSJ1cmwoI2ZpcURyb3ApIiBkPSJNMjEuMiAzLjRhNS42IDUuNiAwIDAgMSA1LjYgMGwxMy40IDcuN2E1LjYgNS42IDAgMCAxIDIuOCA0Ljg1djE1LjVhNS42IDUuNiAwIDAgMS0yLjggNC44NUwyNi44IDQ0LjBhNS42IDUuNiAwIDAgMS01LjYgMEw3LjggMzYuM0E1LjYgNS42IDAgMCAxIDUgMzEuNDV2LTE1LjVhNS42IDUuNiAwIDAgMSAyLjgtNC44NUwyMS4yIDMuNFoiIGZpbGw9InVybCgjZmlxVGlsZVRvcCkiIHN0cm9rZT0idXJsKCNmaXFUaWxlQm9yZGVyKSIgc3Ryb2tlLXdpZHRoPSIxLjIiLz4NCiAgPCEtLSBJbm5lciBPZmZpY2lhbCBNaWNyb3NvZnQgRmFicmljIEYgTWFyayBzY2FsZWQgaW5zaWRlIHRoZSBJUSBIZXhhZ29uIC0tPg0KICA8ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxMC41LCAxMC41KSBzY2FsZSgwLjU3KSI+DQogICAgPHBhdGggZmlsbD0idXJsKCNpN2ZhMWMxLWEpIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGQ9Im01LjY0IDMxLjYtLjU4NiAyLjE0NGMtLjIxOC42ODUtLjUyNCAxLjY5My0uNjg5IDIuNTlhNS42MyA1LjYzIDAgMCAwIDQuNjM4IDcuNTg4Yy43OTIuMTE0IDEuNjg4LjEwOCAyLjY5Mi0uMDRsNC42MTMtLjYzNmEyLjkyIDIuOTIgMCAwIDAgMi40MjEtMi4xMjdsMy4xNzUtMTEuNjYyTDUuNjQgMzEuNTk5WiIgY2xpcC1ydWxlPSJldmVub2RkIi8+PHBhdGggZmlsbD0idXJsKCNpN2ZhMWMxLWIpIiBkPSJNMTAuMTQgMzIuMTUyYy00Ljg2My43NTMtNS44NjEgNC40MjMtNS44NjEgNC40MjNsNC42NTYtMTcuMTEgMjQuMzMzLTMuMjkyLTMuMzE4IDEyLjA1MmExLjcxIDEuNzEgMCAwIDEtMS4zODggMS4yNDRsLS4xMzYuMDIyLTE4LjQyMyAyLjY4NHoiLz48cGF0aCBmaWxsPSJ1cmwoI2k3ZmExYzEtYykiIGZpbGwtb3BhY2l0eT0iLjgiIGQ9Ik0xMC4xNCAzMi4xNTJjLTQuODYzLjc1My01Ljg2MSA0LjQyMy01Ljg2MSA0LjQyM2w0LjY1Ni0xNy4xMSAyNC4zMzMtMy4yOTItMy4zMTggMTIuMDUyYTEuNzEgMS43MSAwIDAgMS0xLjM4OCAxLjI0NGwtLjEzNi4wMjItMTguNDIzIDIuNjg0eiIvPjxwYXRoIGZpbGw9InVybCgjaTdmYTFjMS1kKSIgZD0ibTEyLjg5OSAyMS4yMzUgMjYuOTM4LTMuOThhMS42IDEuNiAwIDAgMCAxLjMyMy0xLjE3bDIuNzgtMTAuMDZhMS41OTUgMS41OTUgMCAwIDAtMS43NC0yLjAxMkwxNi40OTggNy44MWE3LjE5IDcuMTkgMCAwIDAtNS43NzcgNS4xOTNMNy4wMTMgMjYuNDM4Yy43NDQtMi43MTcgMS4yMDItNC4zNTUgNS44ODYtNS4yMDMiLz48cGF0aCBmaWxsPSJ1cmwoI2k3ZmExYzEtZSkiIGQ9Im0xMi44OTkgMjEuMjM1IDI2LjkzOC0zLjk4YTEuNiAxLjYgMCAwIDAgMS4zMjMtMS4xN2wyLjc4LTEwLjA2YTEuNTk1IDEuNTk1IDAgMCAwLTEuNzQtMi4wMTJMMTYuNDk4IDcuODFhNy4xOSA3LjE5IDAgMCAwLTUuNzc3IDUuMTkzTDcuMDEzIDI2LjQzOGMuNzQ0LTIuNzE3IDEuMjAyLTQuMzU1IDUuODg2LTUuMjAzIi8+PHBhdGggZmlsbD0idXJsKCNpN2ZhMWMxLWYpIiBmaWxsLW9wYWNpdHk9Ii40IiBkPSJtMTIuODk5IDIxLjIzNSAyNi45MzgtMy45OGExLjYgMS42IDAgMCAwIDEuMzIzLTEuMTdsMi43OC0xMC4wNmExLjU5NSAxLjU5NSAwIDAgMC0xLjc0LTIuMDEyTDE2LjQ5OCA3LjgxYTcuMTkgNy4xOSAwIDAgMC01Ljc3NyA1LjE5M0w3LjAxMyAyNi40MzhjLjc0NC0yLjcxNyAxLjIwMi00LjM1NSA1Ljg4Ni01LjIwMyIvPjxwYXRoIGZpbGw9InVybCgjaTdmYTFjMS1nKSIgZD0iTTEyLjg5OSAyMS4yMzZjLTMuOTAxLjcwNi00Ljg3IDEuOTYyLTUuNTE0IDMuOTMyTDQuMjc5IDM2LjU3N3MuOTkyLTMuNjMzIDUuNzk2LTQuNDFsMTguMzUyLTIuNjczLjEzNi0uMDIyYTEuNzEgMS43MSAwIDAgMCAxLjM4OC0xLjI0NGwyLjczLTkuOTE1eiIvPjxwYXRoIGZpbGw9InVybCgjaTdmYTFjMS1oKSIgZmlsbC1vcGFjaXR5PSIuMiIgZD0iTTEyLjg5OSAyMS4yMzZjLTMuOTAxLjcwNi00Ljg3IDEuOTYyLTUuNTE0IDMuOTMyTDQuMjc5IDM2LjU3N3MuOTkyLTMuNjMzIDUuNzk2LTQuNDFsMTguMzUyLTIuNjczLjEzNi0uMDIyYTEuNzEgMS43MSAwIDAgMCAxLjM4OC0xLjI0NGwyLjczLTkuOTE1eiIvPjxwYXRoIGZpbGw9InVybCgjaTdmYTFjMS1pKSIgZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNMTAuMDc1IDMyLjE2N2MtNC4wNi42NTctNS4zOTIgMy4zNDUtNS43MSA0LjE2NGE1LjYzIDUuNjMgMCAwIDAgNC42MzggNy41OWMuNzkyLjExNCAxLjY4OC4xMDggMi42OTItLjAzOWw0LjYxMy0uNjM3YTIuOTIgMi45MiAwIDAgMCAyLjQyMS0yLjEyN2wyLjg5NC0xMC42MzMtMTEuNTQ3IDEuNjgzeiIgY2xpcC1ydWxlPSJldmVub2RkIi8+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJpN2ZhMWMxLWEiIHgxPSIxMi45NTMiIHgyPSIxMi45NTMiIHkxPSI0NC4wMDEiIHkyPSIyOS40NTciIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj48c3RvcCBvZmZzZXQ9Ii4wNTYiIHN0b3AtY29sb3I9IiMyQUFDOTQiLz48c3RvcCBvZmZzZXQ9Ii4xNTUiIHN0b3AtY29sb3I9IiMyMzlDODciLz48c3RvcCBvZmZzZXQ9Ii4zNzIiIHN0b3AtY29sb3I9IiMxNzdFNzEiLz48c3RvcCBvZmZzZXQ9Ii41ODgiIHN0b3AtY29sb3I9IiMwRTY5NjEiLz48c3RvcCBvZmZzZXQ9Ii43OTkiIHN0b3AtY29sb3I9IiMwOTVENTciLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMwODU5NTQiLz48L2xpbmVhckdyYWRpZW50PjxsaW5lYXJHcmFkaWVudCBpZD0iaTdmYTFjMS1iIiB4MT0iMzEuMzMxIiB4Mj0iMTcuMjg2IiB5MT0iMzMuNDQ4IiB5Mj0iMTguMTczIiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+PHN0b3Agb2Zmc2V0PSIuMDQyIiBzdG9wLWNvbG9yPSIjQUJFODhFIi8+PHN0b3Agb2Zmc2V0PSIuNTQ5IiBzdG9wLWNvbG9yPSIjMkFBQTkyIi8+PHN0b3Agb2Zmc2V0PSIuOTA2IiBzdG9wLWNvbG9yPSIjMTE3ODY1Ii8+PC9saW5lYXJHcmFkaWVudD48bGluZWFyR3JhZGllbnQgaWQ9Imk3ZmExYzEtYyIgeDE9Ii0zLjE4MiIgeDI9IjEwLjE4MyIgeTE9IjMyLjcwNiIgeTI9IjI4LjE0OCIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPjxzdG9wIHN0b3AtY29sb3I9IiM2QUQ2RjkiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiM2QUQ2RjkiIHN0b3Atb3BhY2l0eT0iMCIvPjwvbGluZWFyR3JhZGllbnQ+PGxpbmVhckdyYWRpZW50IGlkPSJpN2ZhMWMxLWQiIHgxPSI3LjAxMyIgeDI9IjQyLjU4OSIgeTE9IjE1LjIxOSIgeTI9IjE1LjIxOSIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPjxzdG9wIG9mZnNldD0iLjA0MyIgc3RvcC1jb2xvcj0iIzI1RkZENCIvPjxzdG9wIG9mZnNldD0iLjg3NCIgc3RvcC1jb2xvcj0iIzU1RERCOSIvPjwvbGluZWFyR3JhZGllbnQ+PGxpbmVhckdyYWRpZW50IGlkPSJpN2ZhMWMxLWUiIHgxPSI3LjAxMyIgeDI9IjM5LjA2IiB5MT0iMTAuMjQ3IiB5Mj0iMjUuMTI4IiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+PHN0b3Agc3RvcC1jb2xvcj0iIzZBRDZGOSIvPjxzdG9wIG9mZnNldD0iLjIzIiBzdG9wLWNvbG9yPSIjNjBFOUQwIi8+PHN0b3Agb2Zmc2V0PSIuNjUxIiBzdG9wLWNvbG9yPSIjNkRFOUJCIi8+PHN0b3Agb2Zmc2V0PSIuOTk0IiBzdG9wLWNvbG9yPSIjQUJFODhFIi8+PC9saW5lYXJHcmFkaWVudD48bGluZWFyR3JhZGllbnQgaWQ9Imk3ZmExYzEtZiIgeDE9IjkuOTc4IiB4Mj0iMjcuNDA0IiB5MT0iMTMuMDMxIiB5Mj0iMTYuODg1IiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+PHN0b3Agc3RvcC1jb2xvcj0iI2ZmZiIgc3RvcC1vcGFjaXR5PSIwIi8+PHN0b3Agb2Zmc2V0PSIuNDU5IiBzdG9wLWNvbG9yPSIjZmZmIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjZmZmIiBzdG9wLW9wYWNpdHk9IjAiLz48L2xpbmVhckdyYWRpZW50PjxsaW5lYXJHcmFkaWVudCBpZD0iaTdmYTFjMS1nIiB4MT0iMTUuNzU2IiB4Mj0iMTYuMTY4IiB5MT0iMjcuOTYiIHkyPSIxNS43NCIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPjxzdG9wIG9mZnNldD0iLjIwNSIgc3RvcC1jb2xvcj0iIzA2M0QzQiIgc3RvcC1vcGFjaXR5PSIwIi8+PHN0b3Agb2Zmc2V0PSIuNTg2IiBzdG9wLWNvbG9yPSIjMDYzRDNCIiBzdG9wLW9wYWNpdHk9Ii4yMzciLz48c3RvcCBvZmZzZXQ9Ii44NzIiIHN0b3AtY29sb3I9IiMwNjNEM0IiIHN0b3Atb3BhY2l0eT0iLjc1Ii8+PC9saW5lYXJHcmFkaWVudD48bGluZWFyR3JhZGllbnQgaWQ9Imk3ZmExYzEtaCIgeDE9IjIuODEiIHgyPSIxNy43MDEiIHkxPSIyNi43NDQiIHkyPSIyOS41NDUiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj48c3RvcCBzdG9wLWNvbG9yPSIjZmZmIiBzdG9wLW9wYWNpdHk9IjAiLz48c3RvcCBvZmZzZXQ9Ii40NTkiIHN0b3AtY29sb3I9IiNmZmYiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNmZmYiIHN0b3Atb3BhY2l0eT0iMCIvPjwvbGluZWFyR3JhZGllbnQ+PGxpbmVhckdyYWRpZW50IGlkPSJpN2ZhMWMxLWkiIHgxPSIxMy41NjciIHgyPSIxMC42NjIiIHkxPSIzOS45NyIgeTI9IjI1Ljc2NCIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPjxzdG9wIG9mZnNldD0iLjA2NCIgc3RvcC1jb2xvcj0iIzA2M0QzQiIgc3RvcC1vcGFjaXR5PSIwIi8+PHN0b3Agb2Zmc2V0PSIuMTciIHN0b3AtY29sb3I9IiMwNjNEM0IiIHN0b3Atb3BhY2l0eT0iLjEzNSIvPjxzdG9wIG9mZnNldD0iLjU2MiIgc3RvcC1jb2xvcj0iIzA2M0QzQiIgc3RvcC1vcGFjaXR5PSIuNTk5Ii8+PHN0b3Agb2Zmc2V0PSIuODUiIHN0b3AtY29sb3I9IiMwNjNEM0IiIHN0b3Atb3BhY2l0eT0iLjkiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMwNjNEM0IiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz4NCiAgPC9nPg0KPC9zdmc+" x="70" y="86" width="84" height="84"/>
+    <text x="112" y="222" text-anchor="middle" class="f card-name">Fabric IQ</text>
+    <text x="112" y="247" text-anchor="middle" class="f card-role">ONTOLOGY &amp; DATA AGENT</text>
+    <line x1="28" y1="270" x2="196" y2="270" stroke="#334155" stroke-width="1"/>
+    <text x="112" y="302" text-anchor="middle" class="f card-tag">Business Entities</text>
+    <text x="112" y="328" text-anchor="middle" class="f card-tag">Semantic Models</text>
+    <text x="112" y="354" text-anchor="middle" class="f card-tag">Governed NL2SQL</text>
+  </g>
+
+  <!-- CARD 4: Microsoft Foundry (x=984, w=224) -->
+  <g transform="translate(984, 396)" filter="url(#cardShadow)">
+    <rect x="0" y="0" width="224" height="386" rx="20" fill="url(#cardGlass)" stroke="#6366F1" stroke-width="1.8" stroke-opacity="0.85"/>
+    <rect x="0" y="0" width="224" height="6" rx="3" fill="#6366F1"/>
+    <rect x="34" y="26" width="156" height="24" rx="12" fill="#6366F1" fill-opacity="0.22" stroke="#818CF8" stroke-width="1" stroke-opacity="0.55"/>
+    <text x="112" y="42" text-anchor="middle" class="f act-pill" fill="#A5B4FC">ACT 2 &#8226; INTELLIGENCE</text>
+    <rect x="56" y="72" width="112" height="112" rx="26" fill="url(#iconWell)"/>
+    <image href="data:image/svg+xml;base64,PHN2ZyBpZD0idXVpZC02MjA1MDExNy02MzVlLTQyZWQtOTAyYi0yYmEyZWZkOWE3MjIiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgd2lkdGg9IjE4IiBoZWlnaHQ9IjE4IiB2aWV3Qm94PSIwIDAgMTggMTgiPjxkZWZzPjxsaW5lYXJHcmFkaWVudCBpZD0idXVpZC01YTdiZDdmYS02OTM3LTQ0YmQtYTViYS1lMjNlZGRiYjZkMzUiIHgxPSIxMC45MSIgeTE9IjEzLjY2IiB4Mj0iMTMuNjIiIHkyPSIxMy42NiIgZ3JhZGllbnRUcmFuc2Zvcm09InRyYW5zbGF0ZSgwIDIwKSBzY2FsZSgxIC0xKSIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPjxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzMwMmVjOSIgLz48c3RvcCBvZmZzZXQ9Ii4xMiIgc3RvcC1jb2xvcj0iIzE1MTY5OCIgLz48c3RvcCBvZmZzZXQ9Ii4yNSIgc3RvcC1jb2xvcj0iIzBhMGI3ZSIgLz48c3RvcCBvZmZzZXQ9Ii40MyIgc3RvcC1jb2xvcj0iIzA5MGM3ZiIgLz48c3RvcCBvZmZzZXQ9Ii41MSIgc3RvcC1jb2xvcj0iIzE0MTY5OCIgLz48c3RvcCBvZmZzZXQ9Ii42MSIgc3RvcC1jb2xvcj0iIzI4MmFjNCIgLz48c3RvcCBvZmZzZXQ9Ii43NyIgc3RvcC1jb2xvcj0iIzhlOGZmNCIgLz48c3RvcCBvZmZzZXQ9Ii44NSIgc3RvcC1jb2xvcj0iI2E3YTZmNyIgLz48c3RvcCBvZmZzZXQ9Ii45MSIgc3RvcC1jb2xvcj0iI2NhY2FmYiIgLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNmZmYiIC8+PC9saW5lYXJHcmFkaWVudD48bGluZWFyR3JhZGllbnQgaWQ9InV1aWQtYTliMmFjNzgtYmZmMC00NzVkLTg5ZGYtMmM5N2YyMTIyZjkzIiB4MT0iMTIuMjYiIHkxPSI4LjMyIiB4Mj0iMTIuMjYiIHkyPSIxOC4yMyIgZ3JhZGllbnRUcmFuc2Zvcm09InRyYW5zbGF0ZSgwIDIwKSBzY2FsZSgxIC0xKSIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPjxzdG9wIG9mZnNldD0iLjAyIiBzdG9wLWNvbG9yPSIjMjAxYmE2IiAvPjxzdG9wIG9mZnNldD0iLjY0IiBzdG9wLWNvbG9yPSIjMmQyOWM3IiAvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzIwMWJhNiIgLz48L2xpbmVhckdyYWRpZW50PjxsaW5lYXJHcmFkaWVudCBpZD0idXVpZC0wM2IzYjcwYy0xYzhkLTRiM2YtOTkzNS1kOWRhMmIyMGRlMmYiIHgxPSIxNC4xOSIgeTE9IjguMjciIHgyPSIxNC4xOSIgeTI9IjE0LjQ3IiBncmFkaWVudFRyYW5zZm9ybT0idHJhbnNsYXRlKDAgMjApIHNjYWxlKDEgLTEpIiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjMzUzMGMzIiAvPjxzdG9wIG9mZnNldD0iLjUiIHN0b3AtY29sb3I9IiM2ZDcxZDEiIC8+PHN0b3Agb2Zmc2V0PSIuOTciIHN0b3AtY29sb3I9IiNjMGJmZjUiIC8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjZTNlNGZmIiAvPjwvbGluZWFyR3JhZGllbnQ+PGxpbmVhckdyYWRpZW50IGlkPSJ1dWlkLWNhYmM4ZWM5LTMyOTMtNDRiOC1hMzNiLTcwODIzZjU4M2IzMCIgeDE9IjYuNTEiIHkxPSIzIiB4Mj0iNi41MSIgeTI9IjE5LjE1IiBncmFkaWVudFRyYW5zZm9ybT0idHJhbnNsYXRlKDAgMjApIHNjYWxlKDEgLTEpIiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjMzAyZWM5IiAvPjxzdG9wIG9mZnNldD0iLjQ1IiBzdG9wLWNvbG9yPSIjMzAyZWM5IiAvPjxzdG9wIG9mZnNldD0iLjk1IiBzdG9wLWNvbG9yPSIjY2FjYWZiIiAvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzdmN2VhZiIgLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cGF0aCBkPSJNMTEuOTYsMTEuNjhzLjA3LS4xLjA3LS4yNHYtMy44N2MwLS44NS42Ni0xLjc2LDEuNTktMi4wMy0uMDYtLjE5LS42NC0yLjExLS44MS0yLjY1LS4xNy0uNTYtLjY3LTEuOS0xLjI5LTEuOSwwLDAsMCwwLS4wMSwwaDBzLS4wOS4wNS0uMTMuMTNjLS4zMi41OC0uNDYsMy4wMi0uNDYsNC44NHYyLjI2Yy4yNy45Ny45MSwzLjIyLjk2LDMuMzUsMCwwLC4wNS4xLjA5LjFoMFoiIGZpbGw9InVybCgjdXVpZC01YTdiZDdmYS02OTM3LTQ0YmQtYTViYS1lMjNlZGRiYjZkMzUpIiAvPjxwYXRoIGQ9Ik0xMS45NiwxMS42OHMuMDctLjEuMDctLjI0di0zLjg3YzAtLjg1LjY2LTEuNzYsMS41OS0yLjAzLS4wNi0uMTktLjY0LTIuMTEtLjgxLTIuNjUtLjE3LS41Ni0uNjctMS45LTEuMjktMS45LDAsMCwwLDAtLjAxLDBoMHMtLjA5LjA1LS4xMy4xM2MtLjMyLjU4LS40NiwzLjAyLS40Niw0Ljg0djIuMjZjLjI3Ljk3LjkxLDMuMjIuOTYsMy4zNSwwLDAsLjA1LjEuMDkuMWgwWiIgZmlsbD0idXJsKCN1dWlkLWE5YjJhYzc4LWJmZjAtNDc1ZC04OWRmLTJjOTdmMjEyMmY5MykiIC8+PHBhdGggZD0iTTE2LjAxLDUuNDZoLTEuODFjLTEuMjEsMC0yLjE3LDEuMDktMi4xNywyLjExdjMuODdjMCwuMTQtLjA0LjI0LS4wNy4yNHMtLjA5LS4xLS4wOS0uMWMwLDAsLjA3LjIxLjE3LjIxaDEuOThjLjYyLDAsMi40OC0uNjEsMi40OC0yLjUydi0zLjI1YzAtLjQxLS4yNC0uNTUtLjQ5LS41NVoiIGZpbGw9InVybCgjdXVpZC0wM2IzYjcwYy0xYzhkLTRiM2YtOTkzNS1kOWRhMmIyMGRlMmYpIiAvPjxwYXRoIGQ9Ik0yLjM0LDE3aDUuMzhjMi4zNSwwLDMuMi0yLjAzLDMuMi0zLjgxdi03LjIzYzAtMi4wOC4xOS00Ljk3LjYxLTQuOTdoLTMuMjNjLS43NywwLTEuNDMuODItMi4xOCwyLjQ4LS43NSwxLjY2LTQuMzYsMTEuODctNC41MiwxMi4zNi0uMjYuNzktLjAyLDEuMTYuNzQsMS4xNloiIGZpbGw9InVybCgjdXVpZC1jYWJjOGVjOS0zMjkzLTQ0YjgtYTMzYi03MDgyM2Y1ODNiMzApIiAvPjwvc3ZnPg==" x="76" y="92" width="72" height="72"/>
+    <text x="112" y="222" text-anchor="middle" class="f card-name">Microsoft Foundry</text>
+    <text x="112" y="247" text-anchor="middle" class="f card-role">AGENT SERVICE</text>
+    <line x1="28" y1="270" x2="196" y2="270" stroke="#334155" stroke-width="1"/>
+    <text x="112" y="302" text-anchor="middle" class="f card-tag">Frontier AI Models</text>
+    <text x="112" y="328" text-anchor="middle" class="f card-tag">Fabric Knowledge Tool</text>
+    <text x="112" y="354" text-anchor="middle" class="f card-tag">Multi-Agent Reasoning</text>
+  </g>
+
+  <!-- CARD 5: Copilot & Power BI (x=1280, w=224) -->
+  <g transform="translate(1280, 396)" filter="url(#cardShadow)">
+    <rect x="0" y="0" width="224" height="386" rx="20" fill="url(#cardGlass)" stroke="#3B82F6" stroke-width="1.8" stroke-opacity="0.85"/>
+    <rect x="0" y="0" width="224" height="6" rx="3" fill="#3B82F6"/>
+    <rect x="38" y="26" width="148" height="24" rx="12" fill="#3B82F6" fill-opacity="0.20" stroke="#60A5FA" stroke-width="1" stroke-opacity="0.55"/>
+    <text x="112" y="42" text-anchor="middle" class="f act-pill" fill="#93C5FD">ACT 3 &#8226; EXPERIENCE</text>
+    <rect x="38" y="72" width="148" height="112" rx="26" fill="url(#iconWell)"/>
+    <image href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0OCIgaGVpZ2h0PSI0OCIgdmlld0JveD0iMCAwIDQ4IDQ4IiBmaWxsPSJub25lIj48cGF0aCBmaWxsPSJ1cmwoI2kwOTk4MTItcGFpbnQwX2xpbmVhcl80MjU4NF84MjI4MikiIGQ9Ik0yNC4wMDYgNWgtOC42NDdhOSA5IDAgMCAwLTguNzI1IDYuNzkzTDMuMjIgMjUuMjgzQzIuMTAyIDI5LjcwNiA1LjQ0NSAzNCAxMC4wMDcgMzRoNy4yOWwzLjcyMy0xNC43MTdBNyA3IDAgMCAxIDI3LjgwNiAxNGgyLjkwNWwuMDcyLS4yODVDMzEuOSA5LjI5MiAyOC41NjcgNSAyNC4wMDYgNSIvPjxwYXRoIGZpbGw9InVybCgjaTA5OTgxMi1wYWludDFfcmFkaWFsXzQyNTg0XzgyMjgyKSIgZD0iTTI0LjAwNiA1aC04LjY0N2E5IDkgMCAwIDAtOC43MjUgNi43OTNMMy4yMiAyNS4yODNDMi4xMDIgMjkuNzA2IDUuNDQ1IDM0IDEwLjAwNyAzNGg3LjI5bDMuNzIzLTE0LjcxN0E3IDcgMCAwIDEgMjcuODA2IDE0aDIuOTA1bC4wNzItLjI4NUMzMS45IDkuMjkyIDI4LjU2NyA1IDI0LjAwNiA1Ii8+PHBhdGggZmlsbD0idXJsKCNpMDk5ODEyLXBhaW50Ml9saW5lYXJfNDI1ODRfODIyODIpIiBkPSJNMjQuMDA2IDVoLTguNjQ3YTkgOSAwIDAgMC04LjcyNSA2Ljc5M0wzLjIyIDI1LjI4M0MyLjEwMiAyOS43MDYgNS40NDUgMzQgMTAuMDA3IDM0aDcuMjlsMy43MjMtMTQuNzE3QTcgNyAwIDAgMSAyNy44MDYgMTRoMi45MDVsLjA3Mi0uMjg1QzMxLjkgOS4yOTIgMjguNTY3IDUgMjQuMDA2IDUiLz48cGF0aCBmaWxsPSJ1cmwoI2kwOTk4MTItcGFpbnQzX3JhZGlhbF80MjU4NF84MjI4MikiIGQ9Im00MS4zNzkgMzYuMjA0IDMuNDA4LTEzLjQ5QzQ1LjkwNCAxOC4yOTMgNDIuNTYgMTQgMzggMTRoLTcuMjlsLTMuNzE3IDE0LjcxNUE3IDcgMCAwIDEgMjAuMjA2IDM0aC0yLjkwOWwtLjA3Mi4yODNDMTYuMTA3IDM4LjcwNiAxOS40NCA0MyAyNC4wMDIgNDNoOC42NTFhOSA5IDAgMCAwIDguNzI2LTYuNzk2Ii8+PHBhdGggZmlsbD0idXJsKCNpMDk5ODEyLXBhaW50NF9saW5lYXJfNDI1ODRfODIyODIpIiBkPSJtNDEuMzc5IDM2LjIwNCAzLjQwOC0xMy40OUM0NS45MDQgMTguMjkzIDQyLjU2IDE0IDM4IDE0aC03LjI5bC0zLjcxNyAxNC43MTVBNyA3IDAgMCAxIDIwLjIwNiAzNGgtMi45MDlsLS4wNzIuMjgzQzE2LjEwNyAzOC43MDYgMTkuNDQgNDMgMjQuMDAyIDQzaDguNjUxYTkgOSAwIDAgMCA4LjcyNi02Ljc5NiIvPjxkZWZzPjxsaW5lYXJHcmFkaWVudCBpZD0iaTA5OTgxMi1wYWludDBfbGluZWFyXzQyNTg0XzgyMjgyIiB4MT0iMTIuNzMzIiB4Mj0iMTIuOTgyIiB5MT0iOC41MTQiIHkyPSIzNS4yNjgiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj48c3RvcCBvZmZzZXQ9Ii4xNzgiIHN0b3AtY29sb3I9IiMxMDlERjIiLz48c3RvcCBvZmZzZXQ9Ii43MiIgc3RvcC1jb2xvcj0iI0FBRDQ0NSIvPjxzdG9wIG9mZnNldD0iLjk2NSIgc3RvcC1jb2xvcj0iI0ZGRDAwMCIvPjwvbGluZWFyR3JhZGllbnQ+PHJhZGlhbEdyYWRpZW50IGlkPSJpMDk5ODEyLXBhaW50MV9yYWRpYWxfNDI1ODRfODIyODIiIGN4PSIwIiBjeT0iMCIgcj0iMSIgZ3JhZGllbnRUcmFuc2Zvcm09Im1hdHJpeCgtMTkuMTYzNCAzMy40MjQ2IC03Ni4zNjkgLTI2LjU3MTggMjUuNjIgNSkiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj48c3RvcCBvZmZzZXQ9Ii4yNTIiIHN0b3AtY29sb3I9IiMxMDlERjIiLz48c3RvcCBvZmZzZXQ9Ii43MiIgc3RvcC1jb2xvcj0iI0FBRDQ0NSIvPjxzdG9wIG9mZnNldD0iLjk2NSIgc3RvcC1jb2xvcj0iI0ZGRDQwMCIvPjwvcmFkaWFsR3JhZGllbnQ+PGxpbmVhckdyYWRpZW50IGlkPSJpMDk5ODEyLXBhaW50Ml9saW5lYXJfNDI1ODRfODIyODIiIHgxPSIxNS4zNjMiIHgyPSIxNS4yMiIgeTE9IjUiIHkyPSIzNC4wMDEiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj48c3RvcCBzdG9wLWNvbG9yPSIjM0RDQkZGIi8+PHN0b3Agb2Zmc2V0PSIuMjQ3IiBzdG9wLWNvbG9yPSIjMDU4OEY3IiBzdG9wLW9wYWNpdHk9IjAiLz48L2xpbmVhckdyYWRpZW50PjxyYWRpYWxHcmFkaWVudCBpZD0iaTA5OTgxMi1wYWludDNfcmFkaWFsXzQyNTg0XzgyMjgyIiBjeD0iMCIgY3k9IjAiIHI9IjEiIGdyYWRpZW50VHJhbnNmb3JtPSJtYXRyaXgoMTUuNjAxMSAtMzUuODQwOSA5MS40NzIzIDMwLjkxOTQgMjAuMTMxIDQ1LjMwNykiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj48c3RvcCBvZmZzZXQ9Ii4wNzQiIHN0b3AtY29sb3I9IiNGRkIxNTIiLz48c3RvcCBvZmZzZXQ9Ii41IiBzdG9wLWNvbG9yPSIjRjI1OThBIi8+PHN0b3Agb2Zmc2V0PSIuOTQ4IiBzdG9wLWNvbG9yPSIjOEM0OEZGIi8+PC9yYWRpYWxHcmFkaWVudD48bGluZWFyR3JhZGllbnQgaWQ9ImkwOTk4MTItcGFpbnQ0X2xpbmVhcl80MjU4NF84MjI4MiIgeDE9IjM0LjY1MyIgeDI9IjM0LjY4OCIgeTE9IjEyLjI0MiIgeTI9IjIwLjgxMSIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPjxzdG9wIG9mZnNldD0iLjExIiBzdG9wLWNvbG9yPSIjRjhBREZBIi8+PHN0b3Agb2Zmc2V0PSIuNzA4IiBzdG9wLWNvbG9yPSIjQTg2RUREIiBzdG9wLW9wYWNpdHk9IjAiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48L3N2Zz4=" x="50" y="98" width="56" height="56"/>
+    <line x1="116" y1="92" x2="116" y2="164" stroke="#CBD5E1" stroke-width="1.5"/>
+    <image href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0OCIgaGVpZ2h0PSI0OCIgdmlld0JveD0iMCAwIDQ4IDQ4IiBmaWxsPSJub25lIj48bWFzayBpZD0iaTVlNTExMS1tYXNrMF81NjAxN180MDg2MiIgd2lkdGg9IjMwIiBoZWlnaHQ9IjQwIiB4PSI5IiB5PSI0IiBtYXNrVW5pdHM9InVzZXJTcGFjZU9uVXNlIiBzdHlsZT0ibWFzay10eXBlOmFscGhhIj48cGF0aCBmaWxsPSIjZmZmIiBkPSJNMjUuNjY3IDUuNjY3YzAtLjkyLjc0Ni0xLjY2NyAxLjY2Ni0xLjY2N2gxMEMzOC4yNTMgNCAzOSA0Ljc0NiAzOSA1LjY2N3YzNi42NjVjMCAuOTItLjc0NiAxLjY2Ny0xLjY2NyAxLjY2N0gxMC42NjdjLS45MiAwLTEuNjY3LS43NDYtMS42NjctMS42NjdWMjUuNjY2YzAtLjkyLjc0Ny0xLjY2NiAxLjY2Ny0xLjY2Nmg2LjY2N3YtOC4zMzRjMC0uOTIuNzQ2LTEuNjY2IDEuNjY2LTEuNjY2aDYuNjY3eiIvPjwvbWFzaz48ZyBtYXNrPSJ1cmwoI2k1ZTUxMTEtbWFzazBfNTYwMTdfNDA4NjIpIj48cGF0aCBmaWxsPSJ1cmwoI2k1ZTUxMTEtcGFpbnQwX2xpbmVhcl81NjAxN180MDg2MikiIGQ9Ik0zOSA0djM5Ljk5OUgyNS42NjdWNHoiLz48ZyBmaWx0ZXI9InVybCgjaTVlNTExMS1maWx0ZXIwX2RkXzU2MDE3XzQwODYyKSI+PHBhdGggZmlsbD0idXJsKCNpNWU1MTExLXBhaW50MV9saW5lYXJfNTYwMTdfNDA4NjIpIiBkPSJNMzAuNjY3IDE1LjY2NlY0NEgxNy4zMzR2LTMwSDI5Yy45MiAwIDEuNjY3Ljc0NyAxLjY2NyAxLjY2NyIvPjwvZz48cGF0aCBmaWxsPSJ1cmwoI2k1ZTUxMTEtcGFpbnQyX2xpbmVhcl81NjAxN180MDg2MikiIGQ9Ik05IDI0djE5Ljk5OWgxMy4zMzRWMjUuNjY2YzAtLjkyLS43NDctMS42NjYtMS42NjctMS42NjZ6Ii8+PC9nPjxkZWZzPjxmaWx0ZXIgaWQ9Imk1ZTUxMTEtZmlsdGVyMF9kZF81NjAxN180MDg2MiIgd2lkdGg9IjE5Ljk5OSIgaGVpZ2h0PSIzNi42NjYiIHg9IjE0LjAwMSIgeT0iMTEuNSIgY29sb3ItaW50ZXJwb2xhdGlvbi1maWx0ZXJzPSJzUkdCIiBmaWx0ZXJVbml0cz0idXNlclNwYWNlT25Vc2UiPjxmZUZsb29kIGZsb29kLW9wYWNpdHk9IjAiIHJlc3VsdD0iQmFja2dyb3VuZEltYWdlRml4Ii8+PGZlQ29sb3JNYXRyaXggaW49IlNvdXJjZUFscGhhIiByZXN1bHQ9ImhhcmRBbHBoYSIgdmFsdWVzPSIwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMCAxMjcgMCIvPjxmZU9mZnNldCBkeT0iLjE1OCIvPjxmZUdhdXNzaWFuQmx1ciBzdGREZXZpYXRpb249Ii4xNTgiLz48ZmVDb2xvck1hdHJpeCB2YWx1ZXM9IjAgMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDAuMiAwIi8+PGZlQmxlbmQgaW4yPSJCYWNrZ3JvdW5kSW1hZ2VGaXgiIHJlc3VsdD0iZWZmZWN0MV9kcm9wU2hhZG93XzU2MDE3XzQwODYyIi8+PGZlQ29sb3JNYXRyaXggaW49IlNvdXJjZUFscGhhIiByZXN1bHQ9ImhhcmRBbHBoYSIgdmFsdWVzPSIwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMCAxMjcgMCIvPjxmZU9mZnNldCBkeT0iLjgzMyIvPjxmZUdhdXNzaWFuQmx1ciBzdGREZXZpYXRpb249IjEuNjY3Ii8+PGZlQ29sb3JNYXRyaXggdmFsdWVzPSIwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMCAwLjE4IDAiLz48ZmVCbGVuZCBpbjI9ImVmZmVjdDFfZHJvcFNoYWRvd181NjAxN180MDg2MiIgcmVzdWx0PSJlZmZlY3QyX2Ryb3BTaGFkb3dfNTYwMTdfNDA4NjIiLz48ZmVCbGVuZCBpbj0iU291cmNlR3JhcGhpYyIgaW4yPSJlZmZlY3QyX2Ryb3BTaGFkb3dfNTYwMTdfNDA4NjIiIHJlc3VsdD0ic2hhcGUiLz48L2ZpbHRlcj48bGluZWFyR3JhZGllbnQgaWQ9Imk1ZTUxMTEtcGFpbnQwX2xpbmVhcl81NjAxN180MDg2MiIgeDE9IjIzLjQ0NSIgeDI9IjQxLjAyNyIgeTE9IjQiIHkyPSI0MS4yNjgiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj48c3RvcCBzdG9wLWNvbG9yPSIjRTZBRDEwIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjQzg3RTBFIi8+PC9saW5lYXJHcmFkaWVudD48bGluZWFyR3JhZGllbnQgaWQ9Imk1ZTUxMTEtcGFpbnQxX2xpbmVhcl81NjAxN180MDg2MiIgeDE9IjE3LjMzMyIgeDI9IjMyLjExOSIgeTE9IjE0IiB5Mj0iNDIuNjc3IiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+PHN0b3Agc3RvcC1jb2xvcj0iI0Y2RDc1MSIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI0U2QUQxMCIvPjwvbGluZWFyR3JhZGllbnQ+PGxpbmVhckdyYWRpZW50IGlkPSJpNWU1MTExLXBhaW50Ml9saW5lYXJfNTYwMTdfNDA4NjIiIHgxPSI4Ljk5OSIgeDI9IjE3LjE3IiB5MT0iMjQiIHkyPSI0My4zNjUiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj48c3RvcCBzdG9wLWNvbG9yPSIjRjlFNTg5Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjRjZENzUxIi8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PC9zdmc+" x="124" y="98" width="54" height="54"/>
+    <text x="112" y="222" text-anchor="middle" class="f card-name">Copilot &amp; Power BI</text>
+    <text x="112" y="247" text-anchor="middle" class="f card-role">BUSINESS OUTCOMES</text>
+    <line x1="28" y1="270" x2="196" y2="270" stroke="#334155" stroke-width="1"/>
+    <text x="112" y="302" text-anchor="middle" class="f card-tag">M365 Copilot &amp; Teams</text>
+    <text x="112" y="328" text-anchor="middle" class="f card-tag">Direct Lake BI Reports</text>
+    <text x="112" y="354" text-anchor="middle" class="f card-tag">Custom Apps &amp; APIs</text>
+  </g>
+
+  <!-- ===================================================================== -->
+  <!-- FOREGROUND PIPELINE ARROWS (DRAWN ON TOP OF CARDS, ZERO OVERLAP)      -->
+  <!-- ===================================================================== -->
+
+  <!-- Connector 1 <-> 2 (x=326..386, center=356) -->
+  <line x1="330" y1="536" x2="382" y2="536" stroke="#2DD4BF" stroke-width="3" marker-start="url(#arrTealStart)" marker-end="url(#arrTealEnd)"/>
+  <text x="356" y="514" text-anchor="middle" class="f conn-txt" fill="#5EEAD4">ZERO</text>
+  <text x="356" y="526" text-anchor="middle" class="f conn-txt" fill="#5EEAD4">COPY</text>
+
+  <!-- Connector 2 -> 3 (x=622..682, center=652) -->
+  <line x1="624" y1="536" x2="678" y2="536" stroke="#38BDF8" stroke-width="3" marker-end="url(#arrSkyEnd)"/>
+  <text x="652" y="522" text-anchor="middle" class="f conn-txt" fill="#7DD3FC">CONTEXT</text>
+
+  <!-- Connector 3 -> 4 (x=918..978, center=948) -->
+  <line x1="920" y1="536" x2="974" y2="536" stroke="#818CF8" stroke-width="3" marker-end="url(#arrIndigoEnd)"/>
+  <text x="948" y="522" text-anchor="middle" class="f conn-txt" fill="#A5B4FC">GROUND</text>
+
+  <!-- Connector 4 -> 5 (x=1214..1274, center=1244) -->
+  <line x1="1216" y1="536" x2="1270" y2="536" stroke="#60A5FA" stroke-width="3" marker-end="url(#arrBlueEnd)"/>
+  <text x="1244" y="522" text-anchor="middle" class="f conn-txt" fill="#93C5FD">DELIVER</text>
+
+  <!-- Subtle Footer Tagline -->
+  <text x="800" y="844" text-anchor="middle" class="f" style="font-size:15px; font-weight:500; fill:#94A3B8; letter-spacing:0.5px;">
+    Modernize Without Forced Migration  &#8226;  Single Copy in Storage  &#8226;  End-to-End Microsoft Entra ID Governance
+  </text>
+</svg>
