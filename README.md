@@ -16,17 +16,16 @@ This is our three-act enterprise blueprint: **Data → Intelligence → Experien
 
 And at the very start of this journey sits a foundational architectural principle that guides everything in this post:
 
-> **Modernization does not mean forced migration.**  
-> *Don't change a customer's existing Azure Databricks architecture just to introduce Microsoft Fabric or AI. Instead, demonstrate what additional Microsoft capabilities can be layered around their existing investment with zero data duplication.*
+> **Modernization through open interoperability.**  
+> *Organizations don't need to re-architect existing Azure Databricks pipelines to adopt Microsoft Fabric or enterprise AI. Open lakehouse standards let data and AI teams layer Direct Lake analytics, Fabric IQ semantics, and Microsoft Foundry agents directly over governed Unity Catalog data—with zero data duplication.*
 
 ---
 
-## Why "Why Would We Change Our Architecture?" Is the Right Question
+## Extending Existing Lakehouse Investments Without Duplicating Pipelines
 
-If an enterprise has spent years building curated Medallion architectures (Bronze, Silver, Gold), Lakeflow / Delta Live Tables (DLT) pipelines, and fine-grained governance in **Azure Databricks Unity Catalog**, asking them to rip-and-replace or duplicate pipelines just to light up Power BI Direct Lake or Microsoft Foundry agents is a non-starter.
+Many enterprises run mission-critical Medallion architectures (Bronze, Silver, Gold), Lakeflow / Delta Live Tables (DLT) pipelines, and fine-grained governance in **Azure Databricks Unity Catalog**. Rebuilding or duplicating those pipelines simply to light up Power BI Direct Lake or Microsoft Foundry agents adds unnecessary cost, latency, and operational overhead.
 
-A modern lakehouse strategy shouldn't say: *"Here is how to leave Databricks."*  
-Instead, it should prove: **"Here is how an organization already invested in Azure Databricks can extend that architecture with Microsoft Fabric, OneLake, and Microsoft Foundry—while minimizing architectural disruption and avoiding unnecessary data movement."**
+Thanks to open table formats and catalog APIs, **Azure Databricks and Microsoft Fabric work better together**—enabling teams to extend their existing Unity Catalog estate into OneLake, Fabric IQ, and Microsoft Foundry while maintaining a single physical copy of data.
 
 ### Data Is 1/3 of the Story: The 3-Act Framework
 
@@ -39,7 +38,7 @@ As we designed our end-to-end reference implementation, we structured the archit
 
 ```mermaid
 flowchart TB
-    subgraph ACT1["ACT 1 — DATA (1/3): Meet Customers Where Data Lives"]
+    subgraph ACT1["ACT 1 — DATA (1/3): Connect to Data Where It Lives"]
         direction LR
         ADB["<img src='https://raw.githubusercontent.com/masinav-msft/Databricks-Blogs/main/images/icons/azure-databricks.svg' width='36'/><br/><b>Azure Databricks</b><br/>(Unity Catalog, DLT / Lakeflow,<br/>Bronze → Silver → Gold)"]
         INTEROP["<img src='https://raw.githubusercontent.com/masinav-msft/Databricks-Blogs/main/images/icons/mirrored-catalog.svg' width='36'/><br/><b>Zero-Copy Interoperability</b><br/>(Mirrored UC & OneLake Federation)"]
@@ -71,7 +70,7 @@ flowchart TB
 
 | Act | Pillar | Guiding Principle | Key Question Answered | Core Technologies |
 | :--- | :--- | :--- | :--- | :--- |
-| **Act 1 (1/3)** | **DATA** | *Meet customers where their data already lives.* | Where is my enterprise data, and how can the broader Microsoft ecosystem work with it without copying it? | Azure Databricks, Unity Catalog, Mirrored Catalog, Microsoft Fabric, OneLake |
+| **Act 1 (1/3)** | **DATA** | *Connect to enterprise data where it already lives.* | Where is our enterprise data, and how can both lakehouse platforms work with it without copying it? | Azure Databricks, Unity Catalog, Mirrored Catalog, Microsoft Fabric, OneLake |
 | **Act 2 (2/3)** | **INTELLIGENCE** | *Turn trusted business data into intelligence.* | How can AI models and agents reason over governed enterprise ontologies and metrics rather than raw schemas? | **Fabric IQ** (Ontology, Graph & Semantic Models), **Fabric Data Agents**, **Microsoft Foundry**, Azure OpenAI |
 | **Act 3 (3/3)** | **EXPERIENCE** | *Bring intelligence to where work happens.* | Where and how will business users actually consume this intelligence without knowing the underlying plumbing? | Microsoft 365 Copilot, Microsoft Teams, Power BI, Custom APIs/Apps |
 
@@ -99,15 +98,15 @@ Here is the complete landscape of how the two platforms connect today:
 
 ---
 
-## What Our E2E Interoperability Implementation Proves (The 5 Architectural Proofs)
+## Five Design Principles Behind This Reference Implementation
 
-To make this concrete—following the philosophy of **Build Once → Prove It → Document It → Enable Others**—our end-to-end walkthrough is designed to prove five non-negotiable enterprise requirements:
+To keep the architecture practical and production-ready, our end-to-end walkthrough is anchored on five core design principles:
 
-1. **Existing Databricks investment remains meaningful:** We start with a realistic Azure Databricks environment where data engineers curate Bronze, Silver, and Gold tables via Delta Live Tables (DLT) / Lakeflow pipelines registered in Unity Catalog.
-2. **Interoperability is real (not slideware):** We configure live Unity Catalog Mirroring into Fabric and OneLake Catalog Federation back into Databricks.
-3. **Unnecessary data movement is eliminated:** We explicitly show what stays in Azure Databricks and ADLS Gen2 (100% of the physical Parquet/Delta files) versus what gets federated into Fabric (metadata and zero-copy pointers).
-4. **Fabric layers immediate business value:** Rather than stopping at *"I can see my Databricks table in Fabric,"* we layer a **Power BI Direct Lake semantic model**, **Copilot in Power BI**, and a **Fabric Data Agent** on top of the mirrored Databricks tables.
-5. **Governance and security boundaries are preserved:** We document exact authentication, network firewall rules (Workspace Identity + Trusted Workspace Access), and where Unity Catalog vs. OneLake security policies are enforced.
+1. **Preserve existing Azure Databricks engineering:** Start with a realistic Azure Databricks environment where data engineers curate Bronze, Silver, and Gold tables via Delta Live Tables (DLT) / Lakeflow pipelines registered in Unity Catalog.
+2. **End-to-end bidirectional connectivity:** Configure live Unity Catalog Mirroring into Microsoft Fabric alongside OneLake Catalog Federation back into Azure Databricks.
+3. **Eliminate unnecessary data movement:** Keep 100% of the physical Parquet/Delta files in place while federating catalog metadata and zero-copy OneLake shortcuts.
+4. **Deliver immediate business & AI context:** Go beyond table visibility by layering a **Power BI Direct Lake semantic model**, **Fabric IQ Ontology**, **Copilot in Power BI**, and a **Fabric Data Agent** on top of the mirrored Unity Catalog tables.
+5. **Preserve governance and security boundaries:** Document exact authentication flows, network firewall rules (Workspace Identity + Trusted Workspace Access), and where Unity Catalog vs. OneLake security policies are enforced.
 
 ---
 
@@ -340,10 +339,10 @@ One of the 5 core requirements of our architecture is **preserving governance bo
 
 ---
 
-## Summary: Build Once → Prove It → Document It → Enable Others
+## Conclusion: Better Together on an Open Lakehouse Foundation
 
-When advising enterprise customers who have invested heavily in Azure Databricks, our message is simple:
+For organizations building on Azure Databricks, adopting Microsoft Fabric and Microsoft Foundry is an additive architectural evolution built on open standards:
 
-- **Don't disrupt what works:** Keep your battle-tested Spark engineering, Lakeflow/DLT pipelines, and Unity Catalog governance in Azure Databricks.
-- **Connect without copying:** Use **Mirrored Azure Databricks Unity Catalog** and **OneLake Catalog Federation** to create a bidirectional, zero-copy bridge between Azure Databricks and Microsoft Fabric.
-- **Complete the Data → Intelligence → Experience blueprint:** Use **Fabric IQ** (Ontology & Direct Lake Semantic Models) and **Fabric Data Agents** to turn raw tables into governed business context, **Microsoft Foundry** to build multi-tool reasoning agents, and **Copilot / Teams / Apps** to put intelligence directly in the flow of work.
+- **Preserve your engineering foundation:** Keep your existing Spark engineering, Lakeflow/DLT pipelines, and Unity Catalog governance running in Azure Databricks.
+- **Unify without duplicating:** Use **Mirrored Azure Databricks Unity Catalog** and **OneLake Catalog Federation** to establish a bidirectional, zero-copy bridge between Azure Databricks and Microsoft Fabric.
+- **Turn governed data into everyday AI experiences:** Use **Fabric IQ** (Ontology & Direct Lake Semantic Models) and **Fabric Data Agents** to enrich data with business context, **Microsoft Foundry** to orchestrate multi-tool agents, and **Microsoft 365 Copilot, Teams, and Power BI** to deliver insights in the flow of work.

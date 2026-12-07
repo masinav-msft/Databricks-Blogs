@@ -245,6 +245,6 @@
 
   <!-- Subtle Footer Tagline -->
   <text x="800" y="844" text-anchor="middle" class="f" style="font-size:15px; font-weight:500; fill:#94A3B8; letter-spacing:0.5px;">
-    Modernize Without Forced Migration  &#8226;  Single Copy in Storage  &#8226;  End-to-End Microsoft Entra ID Governance
+    Azure Databricks + Microsoft Fabric Better Together  &#8226;  Zero Data Duplication  &#8226;  End-to-End Microsoft Entra ID Governance
   </text>
 </svg>
