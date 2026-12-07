@@ -29,7 +29,7 @@ Thanks to open table formats and catalog APIs, **Azure Databricks and Microsoft 
 
 ### Data Is 1/3 of the Story: The 3-Act Framework
 
-As we designed our end-to-end reference implementation, we structured the architecture around three distinct acts. Your Databricks and Fabric connectivity foundation is **Act 1**—the essential 1/3 that unlocks the entire downstream AI and user experience:
+As we designed our end-to-end reference implementation, we structured the architecture around three distinct acts. The Azure Databricks and Microsoft Fabric connectivity foundation is **Act 1**—the essential 1/3 that unlocks the entire downstream AI and user experience:
 
 ![Unity Catalog Meets OneLake: 3-Act Architecture Blueprint with Official Azure Databricks, Microsoft Fabric, OneLake, Fabric IQ, and Microsoft Foundry Icons](./images/3-act-architecture-diagram.svg)
 
