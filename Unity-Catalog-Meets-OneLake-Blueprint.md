@@ -70,9 +70,9 @@ flowchart TB
 
 | Act | Pillar | Guiding Principle | Key Question Answered | Core Technologies |
 | :--- | :--- | :--- | :--- | :--- |
-| **Act 1 (1/3)** | **DATA** | *Connect to enterprise data where it already lives.* | Where is our enterprise data, and how can both lakehouse platforms work with it without copying it? | Azure Databricks, Unity Catalog, Mirrored Catalog, Microsoft Fabric, OneLake |
-| **Act 2 (2/3)** | **INTELLIGENCE** | *Turn trusted business data into intelligence.* | How can AI models and agents reason over governed enterprise ontologies and metrics rather than raw schemas? | **Fabric IQ** (Ontology, Graph & Semantic Models), **Fabric Data Agents**, **Microsoft Foundry**, Azure OpenAI |
-| **Act 3 (3/3)** | **EXPERIENCE** | *Bring intelligence to where work happens.* | Where and how will business users actually consume this intelligence without knowing the underlying plumbing? | Microsoft 365 Copilot, Microsoft Teams, Power BI, Custom APIs/Apps |
+| **Act 1 (1/3)** | **DATA** | *Unify data in place with zero-copy interoperability.* | How can Azure Databricks and Microsoft Fabric share governed tables bidirectionally without duplicating data? | Azure Databricks, Unity Catalog, Mirrored Catalog, Microsoft Fabric, OneLake |
+| **Act 2 (2/3)** | **INTELLIGENCE** | *Ground AI in governed business semantics.* | How can AI models and agents reason over enterprise ontologies and verified metrics rather than raw schemas? | **Fabric IQ** (Ontology, Graph & Semantic Models), **Fabric Data Agents**, **Microsoft Foundry**, Azure OpenAI |
+| **Act 3 (3/3)** | **EXPERIENCE** | *Deliver insights directly in the flow of work.* | How do business users consume governed data and agentic insights seamlessly across everyday tools? | Microsoft 365 Copilot, Microsoft Teams, Power BI, Custom APIs/Apps |
 
 ---
 

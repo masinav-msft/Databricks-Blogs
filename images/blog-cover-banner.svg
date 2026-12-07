@@ -151,7 +151,7 @@
     <line x1="28" y1="270" x2="196" y2="270" stroke="#334155" stroke-width="1"/>
     <text x="112" y="302" text-anchor="middle" class="f card-tag">Medallion Lakehouse</text>
     <text x="112" y="328" text-anchor="middle" class="f card-tag">DLT &amp; Lakeflow</text>
-    <text x="112" y="354" text-anchor="middle" class="f card-tag">Existing Investment</text>
+    <text x="112" y="354" text-anchor="middle" class="f card-tag">Open Delta &amp; Iceberg</text>
   </g>
 
   <!-- CARD 2: Microsoft Fabric & OneLake (x=392, w=224) -->

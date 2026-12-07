@@ -52,8 +52,8 @@
   <rect x="36" y="90" width="1208" height="36" rx="6" fill="#F3F2F1"/>
   <rect x="48" y="97" width="118" height="22" rx="4" fill="#D83B01"/>
   <text x="107" y="112" text-anchor="middle" class="font zone-num">ACT 1 : DATA (1/3)</text>
-  <text x="178" y="113" class="font zone-title">Connect to Enterprise Data Where It Already Lives</text>
-  <text x="548" y="113" class="font zone-desc">— Bidirectional Zero-Copy Interoperability Built on Open Standards</text>
+  <text x="178" y="113" class="font zone-title">Unify Data in Place with Zero-Copy Interoperability</text>
+  <text x="556" y="113" class="font zone-desc">— Bidirectional Open Standards Across Unity Catalog &amp; OneLake</text>
 
   <!-- Card 1.1: Azure Databricks (x=56, y=140, w=340, h=184) -->
   <g filter="url(#msShadow)">
